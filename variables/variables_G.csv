@@ -1,0 +1,311 @@
+nombre,origen,expresion,gain_canarito,gain_sobre_corte
+gp_335,fórmula gplearn,"add(cdescubierto_preacordado_delta2, add(add(cdescubierto_preacordado_delta2, add(div(ctarjeta_master_delta1, div(tan(div(ccomisiones_otras, mprestamos_personales)), add(add(mtarjeta_visa_consumo, mpayroll), mcaja_ahorro))), ctarjeta_visa_delta1)), ctarjeta_visa_delta2))",0.044196236219213,257.470861646392
+gp_132,fórmula gplearn,"max(sqrt(Visa_status), div(inv(Visa_Finiciomora_delta1), add(mpayroll, div(log(ctarjeta_visa_transacciones), max(Visa_status, div(sqrt(cdescubierto_preacordado_delta2), add(mpayroll, max(div(ccaja_seguridad_lag2, div(div(mpayroll, cprestamos_personales), mcaja_ahorro)), log(ctarjeta_visa_transacciones)))))))))",0.0253010762868279,147.394675868774
+r2_039690,fuerza bruta (F),(mpayroll + ctrx_quarter) * (cproductos / ctarjeta_visa),0.0237518158972528,138.369260097168
+gp_133,fórmula gplearn,"max(Visa_status, div(div(inv(Visa_Finiciomora_delta1), add(mpayroll, div(log(ctarjeta_visa_transacciones), div(div(cliente_vip_delta2, cprestamos_personales), mcaja_ahorro)))), add(mpayroll, max(div(ccaja_seguridad_lag2, div(div(mpayroll, cprestamos_personales), mcaja_ahorro)), log(ctarjeta_visa_transacciones)))))",0.0221927512596358,129.286728416899
+gp_134,fórmula gplearn,"max(Visa_status, div(div(inv(Visa_Finiciomora_delta1), add(mpayroll, div(log(ctarjeta_visa_transacciones), div(div(cliente_vip_delta2, cprestamos_personales), mcaja_ahorro)))), div(add(mpayroll, log(ctarjeta_visa_transacciones)), div(div(cliente_vip_delta2, cprestamos_personales), mcaja_ahorro))))",0.0221520904584661,129.049853687103
+gp_324,fórmula gplearn,"add(cdescubierto_preacordado_delta2, add(div(Master_cadelantosefectivo_delta2, div(tan(div(add(ctarjeta_visa_delta2, div(Master_cadelantosefectivo_delta2, div(tan(div(cliente_edad, mprestamos_personales)), add(add(mtarjeta_visa_consumo, mpayroll), mcaja_ahorro)))), mprestamos_personales)), add(add(mtarjeta_visa_consumo, mpayroll), mcaja_ahorro))), ctarjeta_visa_delta1))",0.0219981031554283,128.152780836848
+gp_319,fórmula gplearn,"add(cdescubierto_preacordado_delta2, add(div(ctarjeta_master_delta1, div(tan(div(cliente_edad, mprestamos_personales)), add(add(mtarjeta_visa_consumo, mpayroll), mcaja_ahorro))), ctarjeta_visa_delta1))",0.0219596157066717,127.92856725122
+gp_318,fórmula gplearn,"add(cdescubierto_preacordado_delta2, add(div(Master_cadelantosefectivo_delta2, div(tan(div(cliente_edad, mprestamos_personales)), add(add(mtarjeta_visa_consumo, mpayroll), mcaja_ahorro))), ctarjeta_visa_delta1))",0.0219565811577742,127.910889096106
+gp_330,fórmula gplearn,"add(cdescubierto_preacordado_delta2, add(ctarjeta_visa_delta2, div(ctarjeta_master_delta1, div(tan(div(cliente_edad, mprestamos_personales)), add(add(mtarjeta_visa_consumo, mpayroll), mcaja_ahorro)))))",0.0218772339025017,127.44864144943
+gp_154,fórmula gplearn,"max(Visa_status, div(sqrt(cdescubierto_preacordado_delta2), div(add(mpayroll, log(ctarjeta_visa_transacciones)), div(sqrt(cdescubierto_preacordado_delta2), add(mpayroll, max(div(ccaja_seguridad_lag2, div(div(cliente_vip_delta2, cprestamos_personales), mcaja_ahorro)), log(ctarjeta_visa_transacciones)))))))",0.021779388086166,126.878628054726
+r2_011565,fuerza bruta (F),(ctarjeta_visa * ctrx_quarter) + (ccaja_seguridad + mpayroll),0.0173494193168917,101.071274902879
+r2_051946,fuerza bruta (F),(mcaja_ahorro / ctarjeta_visa) * (mpayroll + Visa_msaldototal),0.0172095009016505,100.256162168988
+r2_011538,fuerza bruta (F),(ctarjeta_visa * ctrx_quarter) + (cproductos + mpayroll),0.0168378311357026,98.0909521177999
+r2_011829,fuerza bruta (F),(ctarjeta_visa * ctrx_quarter) + (mpayroll / cproductos),0.0165774325933842,96.5739668992025
+r2_051947,fuerza bruta (F),(mcaja_ahorro / ctarjeta_visa) * (mpayroll + Visa_msaldopesos),0.0163448179716871,95.2188404856583
+r2_001784,fuerza bruta (F),(mtarjeta_visa_consumo + mpayroll) + (mcaja_ahorro * ctarjeta_visa_transacciones),0.0157884349549352,91.9775596214237
+r2_037889,fuerza bruta (F),(mcaja_ahorro + mtarjeta_visa_consumo) * (mpayroll + ctrx_quarter),0.0153224534078465,89.2629241523499
+r2_055828,fuerza bruta (F),(ctrx_quarter / ctarjeta_visa) * (cproductos + mpayroll),0.0144646480258601,84.265668509822
+r2_039051,fuerza bruta (F),(mtarjeta_visa_consumo + mpayroll) * (mcaja_ahorro + mpagomiscuentas),0.0133589069516851,77.8240315859546
+r2_047910,fuerza bruta (F),(mcaja_ahorro * ctrx_quarter) * (mpayroll + Visa_msaldopesos),0.0128405271048928,74.804143078894
+r2_084290,fuerza bruta (F),(ccaja_ahorro - cpayroll_trx) / (cproductos * ctrx_quarter),0.0127860841852418,74.4869788442845
+r2_039077,fuerza bruta (F),(mtarjeta_visa_consumo + mpayroll) * (mpayroll + ctrx_quarter),0.0119567736237453,69.6557234454792
+r2_011692,fuerza bruta (F),(ctarjeta_visa * ctrx_quarter) + (cliente_antiguedad * mpayroll),0.0113588366862088,66.1723648681979
+r1_35902,fuerza bruta (F),cproductos / cdescubierto_preacordado,0.0109854473900628,63.9971374725574
+r2_039062,fuerza bruta (F),(mtarjeta_visa_consumo + mpayroll) * (mplazo_fijo_dolares + ctrx_quarter),0.0107613286290518,62.6915047887597
+r2_037868,fuerza bruta (F),(mcaja_ahorro + mtarjeta_visa_consumo) * (ctarjeta_visa_transacciones + mpayroll),0.0106279106370358,61.9142611068976
+r2_001605,fuerza bruta (F),(mtarjeta_visa_consumo + mpayroll) + (mcuentas_saldo + mprestamos_personales),0.0096347201237192,56.1283019592839
+r2_048988,fuerza bruta (F),(ctarjeta_visa * ctrx_quarter) * (cproductos + mpayroll),0.0095717874632159,55.7616796468065
+r2_047909,fuerza bruta (F),(mcaja_ahorro * ctrx_quarter) * (mpayroll + Visa_msaldototal),0.0093510938160112,54.476000404261
+r2_039450,fuerza bruta (F),(mpayroll + ctrx_quarter) * (mcuentas_saldo + mprestamos_personales),0.0083312721885867,48.5348982742912
+gp_312,fórmula gplearn,"add(sqrt(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(log(ctrx_quarter), mcaja_ahorro), max(mtarjeta_visa_consumo, add(mpayroll, add(Visa_mconsumototal, add(mpayroll, cos(mcuenta_corriente_adicional)))))))), ctrx_quarter)), Visa_status)",0.0082262239406611,47.9229261874896
+gp_249,fórmula gplearn,"add(sqrt(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(cos(ccheques_emitidos_rechazados_lag1), mcaja_ahorro), add(mtarjeta_visa_consumo, add(mpayroll, log(add(Visa_mconsumototal, add(mpayroll, log(log(ctrx_quarter)))))))))), ctrx_quarter)), Visa_status)",0.0080597501443682,46.9531116639071
+r2_011683,fuerza bruta (F),(ctarjeta_visa * ctrx_quarter) + (cliente_edad * cpayroll_trx),0.0077657376459247,45.2403040181706
+r2_049023,fuerza bruta (F),(ctarjeta_visa * ctrx_quarter) * (mpayroll + Visa_msaldopesos),0.0065520280032702,38.1696823043028
+r2_002240,fuerza bruta (F),(mpayroll + ctrx_quarter) + (cproductos / ctarjeta_visa),0.0064141913851541,37.3666973474676
+r2_062446,fuerza bruta (F),(ccomisiones_mantenimiento - ctrx_quarter) / (mcaja_ahorro + cdescubierto_preacordado),0.0061364080164381,35.748434585462
+r2_058561,fuerza bruta (F),(mpagomiscuentas + ctrx_quarter) / (mcaja_ahorro + cdescubierto_preacordado),0.0060629696064254,35.3206096772474
+r2_058443,fuerza bruta (F),(mpayroll + ctrx_quarter) / (ctarjeta_visa / ctrx_quarter),0.0054986701235018,32.0332104205708
+r2_025066_delta2,fuerza bruta (F),delta2((ccomisiones_mantenimiento - ctrx_quarter) - (cproductos - ctrx_quarter)),0.0054551601682841,31.7797375772154
+r2_048247,fuerza bruta (F),(cdescubierto_preacordado * ctrx_quarter) * (cproductos + mpayroll),0.004384028906702,25.5397245704959
+r2_055863,fuerza bruta (F),(ctrx_quarter / ctarjeta_visa) * (mpayroll + Visa_msaldopesos),0.0042415000341779,24.709404281767
+r1_02841,fuerza bruta (F),mcuentas_saldo + mprestamos_personales,0.0039263244121509,22.8733081361417
+r2_000437,fuerza bruta (F),(mcaja_ahorro + mtarjeta_visa_consumo) + (mpayroll + mpagomiscuentas),0.0035312437621582,20.5717149672371
+r1_13000_delta2,fuerza bruta (F),delta2(cproductos - ccomisiones_mantenimiento),0.0033951280178814,19.7787551824094
+r2_014980,fuerza bruta (F),(mcaja_ahorro / cliente_edad) + (cproductos * cdescubierto_preacordado),0.0033763154288751,19.6691600241877
+r2_074907,fuerza bruta (F),(mcaja_ahorro + cdescubierto_preacordado) / (cproductos + ctrx_quarter),0.0033182122716243,19.3306726044097
+r2_037466,fuerza bruta (F),(cproductos + ctrx_quarter) * (mcuentas_saldo + mprestamos_personales),0.0033126289129036,19.2981460296677
+r2_037852,fuerza bruta (F),(mcaja_ahorro + mtarjeta_visa_consumo) * (cproductos + mpayroll),0.0033111728352265,19.289663461779
+r2_039794,fuerza bruta (F),(mpayroll + ctrx_quarter) * (ctrx_quarter / ctarjeta_visa),0.0033049172172613,19.2532205542961
+r2_038265,fuerza bruta (F),(mautoservicio + mtarjeta_visa_consumo) * (ctarjeta_visa_transacciones + mpayroll),0.0032588473384249,18.9848345464666
+r2_038826,fuerza bruta (F),(ctarjeta_visa_transacciones + mpayroll) * (cproductos * ctrx_quarter),0.0032465225350531,18.9130348183628
+r2_075162_delta2,fuerza bruta (F),delta2((cproductos / mprestamos_personales) / (cproductos + ctrx_quarter)),0.0032113266818062,18.7079968459682
+r2_042575,fuerza bruta (F),(cseguro_auto - ctrx_quarter) * (mcuentas_saldo + mpayroll),0.0030652667522758,17.8571059302426
+r2_014474,fuerza bruta (F),(mcaja_ahorro / ctarjeta_visa) + (mcuentas_saldo + mprestamos_personales),0.0027974281097738,16.2967774505692
+r2_000505,fuerza bruta (F),(mcaja_ahorro + mtarjeta_visa_consumo) + (cdescubierto_preacordado - cforex_buy),0.0027690213100015,16.1312899828649
+r2_039635,fuerza bruta (F),(mpayroll + ctrx_quarter) * (cdescubierto_preacordado * ctarjeta_visa),0.0025702877117382,14.9735418314352
+r1_13000_delta1,fuerza bruta (F),delta1(cproductos - ccomisiones_mantenimiento),0.0024764720372669,14.4270065467955
+gp_005,fórmula gplearn,"add(inv(inv(div(inv(ctrx_quarter), max(max(max(max(sqrt(Visa_mpagospesos), mprestamos_personales_delta1), mcaja_ahorro), mprestamos_personales_delta1), mcaja_ahorro)))), Visa_status)",0.0023029977738392,13.4164099010389
+gp_337,fórmula gplearn,"add(cdescubierto_preacordado_delta2, add(ctarjeta_visa_delta2, add(div(Master_cadelantosefectivo_delta2, div(tan(div(ccomisiones_otras, mprestamos_personales)), add(add(mtarjeta_visa_consumo, mpayroll), mcaja_ahorro))), ctarjeta_visa_delta1)))",0.0022116546478688,12.8842787658805
+r2_070663_delta1,fuerza bruta (F),delta1((mcaja_ahorro / ctarjeta_visa) / (ccaja_seguridad + cpayroll_trx)),0.0021330864749921,12.4265697639599
+gp_460,fórmula gplearn,"max(Master_status, div(neg(cdescubierto_preacordado_delta2), max(max(cprestamos_personales_delta1, min(ctarjeta_visa, sub(min(ctarjeta_visa, sub(mcaja_ahorro, Visa_mpagospesos)), Visa_mpagospesos))), add(mautoservicio, matm))))",0.0021229932461033,12.3677703601845
+r2_001624,fuerza bruta (F),(mtarjeta_visa_consumo + mpayroll) + (mpayroll + mcuenta_debitos_automaticos),0.0021227055755953,12.3660944986206
+r1_50000_delta1,fuerza bruta (F),delta1(mprestamos_personales / cprestamos_personales),0.0020986659141799,12.2260483574145
+r1_36193_delta2,fuerza bruta (F),delta2(ccuenta_corriente / mprestamos_personales),0.0020975436007293,12.2195101759793
+r1_02709_delta2,fuerza bruta (F),delta2(cdescubierto_preacordado + cprestamos_personales),0.0020879870133248,12.163837046231
+r1_02709_delta1,fuerza bruta (F),delta1(cdescubierto_preacordado + cprestamos_personales),0.002015181171779,11.7396972470244
+gp_156,fórmula gplearn,"max(sqrt(Visa_status), div(sqrt(cdescubierto_preacordado_delta2), add(mpayroll, max(div(ccaja_seguridad_lag2, div(div(Master_mconsumosdolares_lag1, cprestamos_personales), mcaja_ahorro)), log(ctarjeta_visa_transacciones)))))",0.0019508926597724,11.365176247132
+r2_081473_delta1,fuerza bruta (F),delta1((ctrx_quarter / cproductos) / (ccomisiones_mantenimiento - ctrx_quarter)),0.0019429758189949,11.3190556723758
+r1_38524_delta1,fuerza bruta (F),delta1(cprestamos_personales / mprestamos_personales),0.0019139767612011,11.1501179293498
+r2_069282_delta1,fuerza bruta (F),delta1((cproductos / ctrx_quarter) / (mtarjeta_visa_consumo - Visa_mconsumospesos)),0.0019135247857389,11.1474848881307
+r2_070275_delta1,fuerza bruta (F),delta1((ccaja_ahorro / ctrx_quarter) / (cproductos + mpayroll)),0.0017971700694141,10.4696455146561
+r2_057717,fuerza bruta (F),(ctarjeta_visa_transacciones + mpayroll) / (Visa_mfinanciacion_limite / mcaja_ahorro),0.0017501840725045,10.1959225430973
+r2_070301_delta1,fuerza bruta (F),delta1((ccaja_ahorro / ctrx_quarter) / (ccaja_seguridad + cpayroll_trx)),0.0016971426497777,9.88692290917675
+r1_02059,fuerza bruta (F),mcuenta_corriente + mpayroll,0.0016621976593854,9.68334637062476
+gp_250,fórmula gplearn,"add(div(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(log(ctrx_quarter), mcaja_ahorro), add(Visa_mconsumototal, add(mpayroll, log(log(ctrx_quarter))))))), ctrx_quarter), add(mtarjeta_visa_consumo, log(ctrx_quarter))))), ctrx_quarter), ctrx_quarter), Visa_status)",0.0016607573352997,9.67495557731005
+r2_019994,fuerza bruta (F),(ctarjeta_visa_transacciones + mpayroll) - (cliente_vip - mprestamos_personales),0.001659595417868,9.66818667778614
+r2_001361,fuerza bruta (F),(ctarjeta_visa_transacciones + mpayroll) + (cliente_edad * mprestamos_personales),0.0016381410135178,9.54320128430721
+r1_36193_delta1,fuerza bruta (F),delta1(ccuenta_corriente / mprestamos_personales),0.0014779326182429,8.60988666064028
+r2_070663_delta2,fuerza bruta (F),delta2((mcaja_ahorro / ctarjeta_visa) / (ccaja_seguridad + cpayroll_trx)),0.0014611054487129,8.51185781907868
+r2_077142_delta1,fuerza bruta (F),delta1((cproductos / mprestamos_personales) / (mpayroll + ctrx_quarter)),0.0014536109517615,8.46819766263192
+r2_022379_delta2,fuerza bruta (F),delta2((ccaja_ahorro - ctrx_quarter) - (cdescubierto_preacordado - ctrx_quarter)),0.0014519737471578,8.45865991652378
+r1_03351,fuerza bruta (F),ctarjeta_visa + ctarjeta_master,0.0014407882930675,8.39349761428008
+r2_039707,fuerza bruta (F),(mpayroll + ctrx_quarter) * (mcaja_ahorro / cdescubierto_preacordado),0.0014149127565799,8.2427563465858
+gp_464,fórmula gplearn,"max(div(neg(cdescubierto_preacordado_delta2), max(max(cprestamos_personales_delta1, min(ctarjeta_visa, sub(max(cprestamos_personales_delta1, min(ctarjeta_visa, sub(mcaja_ahorro, Visa_mpagospesos))), Visa_mpagospesos))), add(mautoservicio, matm))), Master_status)",0.0013807096538487,8.04350177007573
+gp_435,fórmula gplearn,"max(sub(sub(sub(div(Master_status, mcaja_ahorro), Visa_cconsumos), ctarjeta_visa_transacciones), Visa_cconsumos), max(sub(div(Visa_cconsumos, mextraccion_autoservicio), ctarjeta_visa), Visa_Finiciomora))",0.0013695014328369,7.97820683620146
+r2_074580_delta1,fuerza bruta (F),delta1((ctrx_quarter / ctarjeta_visa) / (ccaja_seguridad + mpayroll)),0.0013495075358002,7.86172981602795
+r2_069912_delta2,fuerza bruta (F),delta2((tcuentas / ctrx_quarter) / (cproductos + mpayroll)),0.0013012650365181,7.58068692820053
+gp_463,fórmula gplearn,"max(Master_status, div(neg(cdescubierto_preacordado_delta2), max(cprestamos_personales_delta1, max(min(ctarjeta_visa, sub(max(cprestamos_personales_delta1, min(ctarjeta_visa, sub(mcaja_ahorro, Visa_mpagospesos))), Visa_mpagospesos)), add(mautoservicio, matm)))))",0.0012800975599573,7.45737306948315
+gp_474,fórmula gplearn,"max(div(max(Master_status, div(neg(cdescubierto_preacordado_delta2), max(max(cprestamos_personales_delta1, min(ctarjeta_visa, sub(mcaja_ahorro, Visa_mpagospesos))), add(mautoservicio, matm)))), max(cprestamos_personales_delta1, max(min(ctarjeta_visa, sub(mcaja_ahorro, Visa_mpagospesos)), add(mautoservicio, matm)))), Master_status)",0.0012251762992596,7.13742219754874
+r2_070306_delta1,fuerza bruta (F),delta1((ccaja_ahorro / ctrx_quarter) / (mpayroll + mcuenta_debitos_automaticos)),0.0012021391359836,7.0032162382646
+r2_054418_delta2,fuerza bruta (F),delta2((ctrx_quarter / ccaja_ahorro) * (cproductos + mpayroll)),0.0012005966567542,6.99423032701417
+r2_077927_delta1,fuerza bruta (F),delta1((cproductos / mprestamos_personales) / (mforex_sell + ctrx_quarter)),0.0011639979962672,6.78102012051703
+r2_058028,fuerza bruta (F),(mtarjeta_visa_consumo + mpayroll) / (ccuenta_corriente / mcaja_ahorro),0.0011612016684378,6.76472975289124
+r1_35032_delta2,fuerza bruta (F),delta2(cliente_antiguedad / cproductos),0.0011451947347361,6.67147930070236
+r2_065565_delta2,fuerza bruta (F),delta2((cproductos * ctrx_quarter) / (ccaja_ahorro - cpayroll_trx)),0.0010982641076424,6.39807889313191
+r2_039444,fuerza bruta (F),(mpayroll + ctrx_quarter) * (mcaja_ahorro + mplazo_fijo_dolares),0.0010858973414437,6.32603470517923
+gp_414,fórmula gplearn,"max(max(sub(max(max(sub(div(Visa_cconsumos, mextraccion_autoservicio), ctarjeta_visa), div(Visa_Finiciomora, log(ctrx_quarter))), sub(div(Master_status, mcaja_ahorro), Visa_cconsumos)), ctarjeta_visa), div(Visa_Finiciomora, ctrx_quarter)), sub(sub(div(Visa_Finiciomora, mcaja_ahorro), ctarjeta_visa_transacciones), Visa_cconsumos))",0.0010830190158731,6.30926664916045
+r2_038250,fuerza bruta (F),(mautoservicio + mtarjeta_visa_consumo) * (cproductos + mpayroll),0.0010814025411216,6.29984966747339
+gp_357,fórmula gplearn,"max(max(sub(div(Visa_cconsumos, mextraccion_autoservicio), ctarjeta_visa), div(Visa_Finiciomora, log(ctrx_quarter))), sub(sub(div(mcomisiones_mantenimiento_delta2, mcaja_ahorro), ctarjeta_visa_transacciones), Visa_cconsumos))",0.0010402167788538,6.05991670924454
+r2_033128,fuerza bruta (F),(ccaja_ahorro / ctrx_quarter) - (cpayroll_trx / ccaja_ahorro),0.0010042290791624,5.85026573348585
+gp_222,fórmula gplearn,"add(div(add(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(log(ctrx_quarter), mcaja_ahorro), add(mtarjeta_visa_consumo, add(Visa_mconsumototal, add(mpayroll, log(log(ctrx_quarter)))))))), Visa_status), ctrx_quarter), Visa_status)",0.000994366212584,5.79280833499512
+gp_384,fórmula gplearn,"max(sub(sub(div(ccuenta_corriente_delta1, mcaja_ahorro), ctarjeta_visa_transacciones), Visa_cconsumos), max(sub(div(abs(ctarjeta_master_delta1), log(mautoservicio)), ctarjeta_visa), Visa_Finiciomora))",0.0009923260303593,5.780922990897
+r1_46365,fuerza bruta (F),mcuenta_corriente / cliente_edad,0.0009778594232543,5.69664590951971
+gp_434,fórmula gplearn,"max(sub(sub(max(max(sub(div(abs(ctarjeta_master_delta1), mextraccion_autoservicio), ctarjeta_visa), div(Visa_Finiciomora, ctrx_quarter)), sub(div(Master_status, mcaja_ahorro), Visa_cconsumos)), ctarjeta_visa_transacciones), Visa_cconsumos), max(sub(sub(div(abs(ctarjeta_master_delta1), log(mextraccion_autoservicio)), ctarjeta_visa), ctarjeta_visa), Visa_Finiciomora))",0.0009452890476812,5.50690299518283
+r1_02860,fuerza bruta (F),mcuentas_saldo + mpayroll,0.0009421598649455,5.48867353846598
+gp_320,fórmula gplearn,"add(cdescubierto_preacordado_delta1, add(cdescubierto_preacordado_delta2, add(ctarjeta_visa_delta2, div(ctarjeta_master_delta1, div(tan(div(cliente_edad, mprestamos_personales)), add(add(mtarjeta_visa_consumo, mpayroll), mcaja_ahorro))))))",0.0009201715367367,5.36057770283823
+gp_256,fórmula gplearn,"add(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(cos(mprestamos_personales_delta1), mcaja_ahorro), add(mtarjeta_visa_consumo, add(mpayroll, div(Visa_madelantopesos, div(Visa_status, div(Visa_madelantopesos, div(div(cos(ccheques_emitidos_rechazados_lag1), mcaja_ahorro), add(mtarjeta_visa_consumo, add(mpayroll, log(ctrx_quarter)))))))))))), ctrx_quarter), Visa_status)",0.0009067128642843,5.28217247448945
+r1_02836,fuerza bruta (F),mcuentas_saldo + mtarjeta_visa_consumo,0.0008968321417425,5.22461105378596
+gp_483,fórmula gplearn,"max(Master_status, div(neg(cdescubierto_preacordado_delta2), max(max(cprestamos_personales_delta1, min(ctarjeta_visa, max(cprestamos_personales_delta1, min(ctarjeta_visa, sub(mcaja_ahorro, Visa_mpagospesos))))), add(mautoservicio, matm))))",0.0008927512683065,5.20083740042255
+gp_007,fórmula gplearn,"add(inv(inv(div(inv(ctrx_quarter), max(max(sqrt(Visa_mpagospesos), mprestamos_personales_delta1), max(max(sqrt(Visa_mpagospesos), mprestamos_personales_delta1), mcaja_ahorro))))), Visa_status)",0.0008692908785149,5.06416588060719
+gp_285,fórmula gplearn,"add(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(log(ctrx_quarter), mcaja_ahorro), max(mtarjeta_visa_consumo, add(mpayroll, log(log(ctrx_quarter))))))), ctrx_quarter), Visa_status)",0.0008690815571966,5.06294645232999
+gp_002,fórmula gplearn,"add(inv(inv(inv(inv(div(inv(ctrx_quarter), max(max(sqrt(Visa_mpagospesos), mprestamos_personales_delta1), mcaja_ahorro)))))), Visa_status)",0.0008599751105854,5.00989567570087
+r1_02706_delta2,fuerza bruta (F),delta2(cdescubierto_preacordado + ctarjeta_master),0.0008526629149826,4.96729753922064
+gp_150,fórmula gplearn,"max(Visa_status, div(sqrt(cdescubierto_preacordado_delta2), add(mpayroll, max(div(ccaja_seguridad_lag2, div(div(sqrt(cdescubierto_preacordado_delta2), div(add(mpayroll, log(ctarjeta_visa_transacciones)), div(div(cliente_vip_delta2, cprestamos_personales), mcaja_ahorro))), mcaja_ahorro)), log(ctarjeta_visa_transacciones)))))",0.0008422658877962,4.9067283193676
+gp_311,fórmula gplearn,"add(div(add(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(div(mcuenta_corriente_adicional_delta2, mpayroll), mcaja_ahorro), add(mtarjeta_visa_consumo, log(log(ctrx_quarter)))))), Visa_status), ctrx_quarter), Visa_status)",0.0008378922493906,4.88124912599849
+gp_241,fórmula gplearn,"add(div(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(cos(ccheques_emitidos_rechazados_lag1), mcaja_ahorro), add(mtarjeta_visa_consumo, add(mpayroll, log(log(ctrx_quarter))))))), ctrx_quarter), ctrx_quarter), Visa_status)",0.0008327327879789,4.8511920195807
+r2_074994_delta2,fuerza bruta (F),delta2((mcuenta_corriente - cprestamos_prendarios) / (cproductos + ctrx_quarter)),0.0008325716827027,4.8502534800618
+r2_020150,fuerza bruta (F),(ctarjeta_visa_transacciones + mpayroll) - (active_quarter / mcaja_ahorro),0.0008307944811738,4.83990016384967
+r1_25337,fuerza bruta (F),mcaja_ahorro * ctrx_quarter,0.0008270126751829,4.81786876637442
+gp_300,fórmula gplearn,"add(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(add(div(div(Visa_Finiciomora, div(Master_mconsumospesos, div(div(log(ctrx_quarter), mcaja_ahorro), add(Visa_mconsumototal, add(mpayroll, log(ctrx_quarter)))))), ctrx_quarter), Visa_status), max(mtarjeta_visa_consumo, add(mpayroll, log(ctrx_quarter)))))), ctrx_quarter), Visa_status)",0.0008239980322704,4.80030657613731
+gp_461,fórmula gplearn,"max(Master_status, div(neg(cdescubierto_preacordado_delta2), max(max(cprestamos_personales_delta1, min(ctarjeta_visa, sub(max(cprestamos_personales_delta1, min(ctarjeta_visa, sub(mcaja_ahorro, Visa_mpagospesos))), Visa_mpagospesos))), add(mautoservicio, matm))))",0.0008233639428999,4.79661260690936
+gp_479,fórmula gplearn,"max(div(max(div(neg(cdescubierto_preacordado_delta2), max(max(cprestamos_personales_delta1, min(ctarjeta_visa, sub(mcaja_ahorro, Visa_mpagospesos))), add(mautoservicio, matm))), Master_status), max(cprestamos_personales_delta1, max(min(ctarjeta_visa, sub(mcaja_ahorro, Visa_mpagospesos)), max(mautoservicio, matm)))), Master_status)",0.0008191069682623,4.77181305333419
+gp_238,fórmula gplearn,"add(div(add(div(Visa_Finiciomora, div(Master_mconsumospesos, div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(log(ctrx_quarter), mcaja_ahorro), add(mtarjeta_visa_consumo, add(mpayroll, log(ctrx_quarter)))))), add(Visa_mconsumototal, add(mtarjeta_visa_consumo, add(mpayroll, log(ctrx_quarter))))))), Visa_status), ctrx_quarter), Visa_status)",0.0008180401882904,4.76559838932504
+r2_071002,fuerza bruta (F),(mcaja_ahorro / cliente_edad) / (mcaja_ahorro + cdescubierto_preacordado),0.0008143498578897,4.7440998946723
+gp_266,fórmula gplearn,"add(add(sqrt(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(cos(thomebanking_lag2), mcaja_ahorro), add(mtarjeta_visa_consumo, add(mpayroll, log(log(ctrx_quarter))))))), ctrx_quarter)), Visa_status), Visa_status)",0.0008035945069458,4.68144321365793
+gp_346,fórmula gplearn,"add(add(cdescubierto_preacordado_delta2, div(ctarjeta_master_delta1, div(tan(div(ccomisiones_otras, mprestamos_personales)), add(add(mtarjeta_visa_consumo, mpayroll), mcaja_ahorro)))), add(div(ctarjeta_master_delta1, div(tan(div(cliente_edad, mprestamos_personales)), add(add(mtarjeta_visa_consumo, mpayroll), mcaja_ahorro))), ctarjeta_visa_delta2))",0.0007981494192971,4.64972215483946
+r2_011690,fuerza bruta (F),(ctarjeta_visa * ctrx_quarter) + (cliente_antiguedad * mprestamos_personales),0.0007851532703976,4.5740114169696
+gp_287,fórmula gplearn,"add(sqrt(sqrt(sqrt(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(log(ctrx_quarter), mcaja_ahorro), add(mtarjeta_visa_consumo, add(mpayroll, log(log(ctrx_quarter))))))), ctrx_quarter)))), Visa_status)",0.0007803791077699,4.54619891820167
+r2_074996_delta2,fuerza bruta (F),delta2((mcuenta_corriente - mcomisiones_mantenimiento) / (cproductos + ctrx_quarter)),0.0007494525188598,4.36603209460669
+gp_432,fórmula gplearn,"max(max(sub(div(Visa_cconsumos, mextraccion_autoservicio), ctarjeta_visa), div(Visa_Finiciomora, log(ctrx_quarter))), sub(max(sub(div(Visa_Finiciomora, mcaja_ahorro), ctarjeta_visa_transacciones), Visa_Finiciomora), Visa_cconsumos))",0.000738759633578,4.3037393153451
+gp_394,fórmula gplearn,"max(sub(sub(div(max(sub(div(Visa_Finiciomora, mcaja_ahorro), Visa_cconsumos), Visa_Finiciomora), log(ctrx_quarter)), ctarjeta_visa_transacciones), Visa_cconsumos), max(sub(div(Visa_cconsumos, mextraccion_autoservicio), ctarjeta_visa), Visa_Finiciomora))",0.0007358747015951,4.28693277282134
+gp_259,fórmula gplearn,"add(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(Visa_Finiciomora, div(Master_mconsumospesos, div(div(cos(ccheques_emitidos_rechazados_lag1), mcaja_ahorro), add(mtarjeta_visa_consumo, add(mpayroll, log(ctrx_quarter)))))), add(Visa_mconsumototal, add(mpayroll, log(log(ctrx_quarter))))))), ctrx_quarter), Visa_status)",0.0007348884441814,4.28118720333761
+r2_074975_delta1,fuerza bruta (F),delta1((cliente_vip - mcuenta_corriente) / (cproductos + ctrx_quarter)),0.0007323420174826,4.26635266690736
+r2_070664_delta2,fuerza bruta (F),delta2((mcaja_ahorro / ctarjeta_visa) / (ccaja_seguridad + mpayroll)),0.0007217312474361,4.20453826051657
+gp_458,fórmula gplearn,"max(div(neg(cdescubierto_preacordado_delta2), max(max(cprestamos_personales_delta1, min(ctarjeta_visa, sub(max(max(cprestamos_personales_delta1, min(ctarjeta_visa, sub(mcaja_ahorro, Visa_mpagospesos))), add(mautoservicio, matm)), Visa_mpagospesos))), add(mautoservicio, matm))), Master_status)",0.0007195855897428,4.19203845550269
+gp_151,fórmula gplearn,"max(Visa_status, div(sqrt(cdescubierto_preacordado_delta2), add(mpayroll, max(div(ccaja_seguridad_lag2, div(div(mpayroll, cprestamos_personales), mcaja_ahorro)), div(add(mpayroll, log(ctarjeta_visa_transacciones)), div(div(cliente_vip_delta2, cprestamos_personales), mcaja_ahorro))))))",0.0007168538876632,4.17612457349909
+gp_325,fórmula gplearn,"add(cdescubierto_preacordado_delta1, add(cdescubierto_preacordado_delta2, add(ctarjeta_visa_delta2, div(ctarjeta_master_delta1, div(tan(div(ccomisiones_otras, mprestamos_personales)), add(add(mtarjeta_visa_consumo, mpayroll), mcaja_ahorro))))))",0.0007083921170134,4.12682943964534
+r2_039636_delta2,fuerza bruta (F),delta2((mpayroll + ctrx_quarter) * (cdescubierto_preacordado * ctrx_quarter)),0.0007077039574602,4.12282047760985
+r1_01614,fuerza bruta (F),tcuentas + cdescubierto_preacordado,0.0006781912312869,3.95089029333593
+r2_073876_delta1,fuerza bruta (F),delta1((Visa_status / mcaja_ahorro) / (ccaja_seguridad + cpayroll_trx)),0.0006773277659504,3.94586006490009
+gp_299,fórmula gplearn,"add(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(log(ctrx_quarter), mcaja_ahorro), add(add(Visa_mconsumototal, add(mtarjeta_visa_consumo, cos(mcuenta_corriente_adicional))), add(mpayroll, log(log(ctrx_quarter))))))), ctrx_quarter), Visa_status)",0.0006701296784738,3.90392667999364
+gp_295,fórmula gplearn,"add(sqrt(sqrt(sqrt(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(log(div(div(mcuenta_corriente_adicional_delta2, mpayroll), mcaja_ahorro)), mcaja_ahorro), max(mtarjeta_visa_consumo, add(mpayroll, log(ctrx_quarter)))))), ctrx_quarter)))), Visa_status)",0.0006418041972252,3.73891294381357
+r2_049080,fuerza bruta (F),(ctarjeta_visa * ctrx_quarter) * (mcaja_ahorro - Visa_mpagospesos),0.0006354239018137,3.70174371182257
+gp_281,fórmula gplearn,"add(div(add(div(Visa_Finiciomora, div(Master_mconsumospesos, div(add(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(div(mcuenta_corriente_adicional_delta2, mpayroll), mcaja_ahorro), add(Visa_mconsumototal, add(mpayroll, cos(cos(mcuenta_corriente_adicional))))))), ctrx_quarter), Visa_status), add(Visa_mconsumototal, add(mtarjeta_visa_consumo, add(mpayroll, log(ctrx_quarter))))))), Visa_status), ctrx_quarter), Visa_status)",0.0006312444433824,3.67739573888267
+r2_074986_delta2,fuerza bruta (F),delta2((tcuentas - mcuenta_corriente) / (cproductos + ctrx_quarter)),0.0006249841425219,3.64092555059017
+r1_25258,fuerza bruta (F),mcaja_ahorro * mtarjeta_visa_consumo,0.000623785059655,3.63394013904115
+r2_001625,fuerza bruta (F),(mtarjeta_visa_consumo + mpayroll) + (mpayroll + mpagomiscuentas),0.000615446870505,3.58536494511766
+gp_412,fórmula gplearn,"max(sub(div(Visa_status_delta1, log(mautoservicio)), ctarjeta_visa), div(max(sub(div(Visa_Finiciomora, mcaja_ahorro), Visa_cconsumos), Visa_Finiciomora), log(ctrx_quarter)))",0.0006113474281539,3.5614831161498
+r1_49333,fuerza bruta (F),ctrx_quarter / ctarjeta_visa,0.0005922814353449,3.45041172146551
+gp_452,fórmula gplearn,"max(sub(div(Visa_Finiciomora, mcaja_ahorro), ctarjeta_visa_transacciones), max(sub(max(sub(div(abs(ctarjeta_master_delta1), mautoservicio), ctarjeta_visa), div(max(sub(div(Visa_Finiciomora, mcaja_ahorro), Visa_cconsumos), Visa_Finiciomora), log(ctrx_quarter))), ctarjeta_visa), div(Visa_Finiciomora, ctrx_quarter)))",0.000578696695122,3.37127206909575
+gp_245,fórmula gplearn,"add(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(div(mcuenta_corriente_adicional_delta2, mpayroll), mcaja_ahorro), add(mtarjeta_visa_consumo, add(Visa_mconsumototal, log(log(ctrx_quarter))))))), ctrx_quarter), Visa_status)",0.0005766672654582,3.35944936542498
+r2_021054,fuerza bruta (F),(mpayroll + ctrx_quarter) - (mcomisiones_mantenimiento / mcaja_ahorro),0.0005643336923948,3.28759854835397
+r2_073876_delta2,fuerza bruta (F),delta2((Visa_status / mcaja_ahorro) / (ccaja_seguridad + cpayroll_trx)),0.0005611992607837,3.2693385136379
+r2_068113_delta2,fuerza bruta (F),delta2((cliente_edad / mcaja_ahorro) / (mpayroll + mcuenta_debitos_automaticos)),0.000559832741285,3.26137767844275
+r2_011621_delta2,fuerza bruta (F),delta2((ctarjeta_visa * ctrx_quarter) + (mcuenta_corriente - cprestamos_prendarios)),0.0005580952445789,3.25125566778543
+r2_070432_delta1,fuerza bruta (F),delta1((ccaja_ahorro / ctrx_quarter) / (cproductos * cdescubierto_preacordado)),0.0005561347484432,3.23983454525349
+r2_037874,fuerza bruta (F),(mcaja_ahorro + mtarjeta_visa_consumo) * (mplazo_fijo_dolares + ctrx_quarter),0.0005554284858148,3.23572012142377
+gp_248,fórmula gplearn,"max(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(Visa_status, div(Visa_madelantopesos, div(div(div(mcuenta_corriente_adicional_delta2, mpayroll), mcaja_ahorro), add(mtarjeta_visa_consumo, add(mpayroll, log(ctrx_quarter)))))), add(Visa_mconsumototal, add(mpayroll, cos(mcuenta_corriente_adicional)))))), ctrx_quarter), Visa_status)",0.0005533337563133,3.2235170051451
+gp_228,fórmula gplearn,"add(sqrt(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(add(sqrt(sqrt(sqrt(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(log(ctrx_quarter), mcaja_ahorro), max(mtarjeta_visa_consumo, add(Visa_mconsumototal, add(mpayroll, log(ctrx_quarter))))))), ctrx_quarter)))), Visa_status), add(mtarjeta_visa_consumo, add(mpayroll, log(ctrx_quarter)))))), ctrx_quarter)), Visa_status)",0.0005500517383115,3.20439718691727
+r1_25257,fuerza bruta (F),mcaja_ahorro * ctarjeta_visa_transacciones,0.0005497345676105,3.20254946818227
+gp_278,fórmula gplearn,"add(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(div(div(mcuenta_corriente_adicional_delta2, mpayroll), mcaja_ahorro), add(mtarjeta_visa_consumo, add(mpayroll, cos(mcuenta_corriente_adicional)))), add(Visa_mconsumototal, log(log(ctrx_quarter)))))), ctrx_quarter), Visa_status)",0.0005415274855918,3.15473805572453
+gp_145,fórmula gplearn,"max(Visa_status, div(max(Visa_status, div(sqrt(cdescubierto_preacordado_delta2), add(mpayroll, max(div(ccaja_seguridad_lag2, div(div(cliente_vip_delta2, cprestamos_personales), mcaja_ahorro)), log(ctarjeta_visa_transacciones))))), add(mpayroll, max(div(ccaja_seguridad_lag2, div(div(cliente_vip_delta2, cprestamos_personales), mcaja_ahorro)), log(ctarjeta_visa_transacciones)))))",0.0005386928973851,3.1382247973469
+r1_06329,fuerza bruta (F),mpayroll + mcuenta_debitos_automaticos,0.0005375064592026,3.13131304903397
+gp_147,fórmula gplearn,"max(Visa_status, div(sqrt(cdescubierto_preacordado_delta2), add(mpayroll, max(div(ccaja_seguridad_lag2, div(div(mpayroll, cprestamos_personales), mcaja_ahorro)), log(ctarjeta_visa_transacciones)))))",0.0005358037298956,3.12139358033433
+gp_415,fórmula gplearn,"max(sub(div(abs(ctarjeta_master_delta1), log(mautoservicio)), ctarjeta_visa), div(max(sub(div(max(sub(div(Visa_Finiciomora, mcaja_ahorro), Visa_cconsumos), Visa_Finiciomora), log(ctrx_quarter)), Visa_cconsumos), Visa_Finiciomora), log(ctrx_quarter)))",0.0005353081208052,3.11850634579858
+r2_070307_delta2,fuerza bruta (F),delta2((ccaja_ahorro / ctrx_quarter) / (mpayroll + mpagomiscuentas)),0.0005313505245382,3.09545085944806
+r1_06121,fuerza bruta (F),ccaja_seguridad + cpayroll_trx,0.0005069369729994,2.95322657321297
+gp_465,fórmula gplearn,"max(div(neg(cdescubierto_preacordado_delta2), max(cprestamos_personales_delta1, max(min(ctarjeta_visa, sub(min(ctarjeta_visa, sub(mcaja_ahorro, Visa_mpagospesos)), Visa_mpagospesos)), add(mautoservicio, matm)))), Master_status)",0.0005053418782202,2.94393414330643
+r1_24426_delta2,fuerza bruta (F),delta2(cproductos * cdescubierto_preacordado),0.0005033052171471,2.9320693121299
+r1_52229_delta1,fuerza bruta (F),delta1(Visa_mpagominimo / cpayroll_trx),0.0005010091668842,2.91869337584784
+gp_288,fórmula gplearn,"add(sqrt(sqrt(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(log(ctrx_quarter), mcaja_ahorro), add(mtarjeta_visa_consumo, add(mpayroll, log(log(ctrx_quarter))))))), add(mpayroll, log(ctrx_quarter))))), Visa_status)",0.0004908678925774,2.85961407730724
+r2_067739_delta2,fuerza bruta (F),delta2((ctarjeta_visa * ctrx_quarter) / (ccaja_seguridad + cpayroll_trx)),0.0004869426792492,2.83674724193399
+r2_091578_delta2,fuerza bruta (F),delta2((cliente_vip - mcaja_ahorro) / (mcaja_ahorro / ccaja_ahorro)),0.0004752476380774,2.76861627456882
+gp_292,fórmula gplearn,"add(div(add(div(Visa_Finiciomora, div(Visa_madelantopesos, div(sqrt(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(log(ctrx_quarter), mcaja_ahorro), add(mtarjeta_visa_consumo, add(Visa_mconsumototal, add(mpayroll, cos(mcuenta_corriente_adicional))))))), ctrx_quarter)), add(mtarjeta_visa_consumo, max(mpayroll, log(ctrx_quarter)))))), Visa_status), ctrx_quarter), Visa_status)",0.0004742894293942,2.76303410657465
+r2_071743_delta1,fuerza bruta (F),delta1((ctrx_quarter / tcuentas) / (ccaja_seguridad + cpayroll_trx)),0.0004740793433998,2.7618102235784
+r1_48154,fuerza bruta (F),ctrx_quarter / ccaja_ahorro,0.0004716376678803,2.74758592862392
+r2_065106,fuerza bruta (F),(cliente_edad * mcaja_ahorro) / (mcaja_ahorro + cdescubierto_preacordado),0.0004711543043014,2.7447700318918
+gp_332,fórmula gplearn,"add(cdescubierto_preacordado_delta2, add(cdescubierto_preacordado_delta2, add(div(ctarjeta_master_delta1, div(tan(div(cliente_edad, mprestamos_personales)), add(add(mtarjeta_visa_consumo, mpayroll), mcaja_ahorro))), ctarjeta_visa_delta2)))",0.0004694256460136,2.73469951057762
+r1_04989,fuerza bruta (F),mplazo_fijo_dolares + ctrx_quarter,0.0004684226756134,2.72885657744017
+gp_252,fórmula gplearn,"add(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(add(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(div(mcuenta_corriente_adicional_delta2, mpayroll), mcaja_ahorro), add(Visa_mconsumototal, add(mpayroll, log(log(ctrx_quarter))))))), ctrx_quarter), Visa_status), add(mtarjeta_visa_consumo, add(mpayroll, add(mpayroll, log(ctrx_quarter))))))), ctrx_quarter), Visa_status)",0.0004626370609903,2.69515173491088
+gp_459,fórmula gplearn,"max(Master_status, div(neg(cdescubierto_preacordado_delta2), max(max(cprestamos_personales_delta1, min(ctarjeta_visa, sub(max(max(cprestamos_personales_delta1, min(ctarjeta_visa, sub(mcaja_ahorro, Visa_mpagospesos))), add(mautoservicio, matm)), Visa_mpagospesos))), add(mautoservicio, matm))))",0.0004616721952072,2.68953078512443
+r2_000806,fuerza bruta (F),(mautoservicio + mtarjeta_visa_consumo) + (mcaja_ahorro + mplazo_fijo_dolares),0.0004615669152346,2.68891746309531
+r2_002078_lag2,fuerza bruta (F),lag2((mpayroll + ctrx_quarter) + (ccaja_ahorro - cpayroll_trx)),0.0004560247834207,2.65663106100459
+r2_038842_lag1,fuerza bruta (F),lag1((ctarjeta_visa_transacciones + mpayroll) * (mcaja_ahorro * ctrx_quarter)),0.00045451728084,2.64784891072195
+r2_000436,fuerza bruta (F),(mcaja_ahorro + mtarjeta_visa_consumo) + (mpayroll + mcuenta_debitos_automaticos),0.0004435727449274,2.58409010832628
+r1_48688,fuerza bruta (F),ctrx_quarter / cdescubierto_preacordado,0.0004287021516007,2.49745955322585
+gp_470,fórmula gplearn,"max(div(max(Master_status, div(neg(cdescubierto_preacordado_delta2), max(max(cprestamos_personales_delta1, min(ctarjeta_visa, sub(mcaja_ahorro, Visa_mpagospesos))), add(mautoservicio, matm)))), max(max(cprestamos_personales_delta1, min(ctarjeta_visa, sub(mcaja_ahorro, Visa_mpagospesos))), add(mautoservicio, matm))), Master_status)",0.0004279305132525,2.49296427472732
+r2_037867,fuerza bruta (F),(mcaja_ahorro + mtarjeta_visa_consumo) * (ctarjeta_visa + ctrx_quarter),0.000427784906296,2.49211602266452
+gp_467,fórmula gplearn,"max(Master_status, div(div(neg(cdescubierto_preacordado_delta2), max(cprestamos_personales_delta1, max(min(ctarjeta_visa, sub(mcaja_ahorro, Visa_mpagospesos)), max(mautoservicio, matm)))), max(max(cprestamos_personales_delta1, min(ctarjeta_visa, sub(mcaja_ahorro, Visa_mpagospesos))), add(mautoservicio, matm))))",0.0004259653258953,2.48151582288109
+r2_058976_delta1,fuerza bruta (F),delta1((mforex_sell + ctrx_quarter) / (ccaja_seguridad + cpayroll_trx)),0.0004120242737071,2.40030042930402
+r1_49297_delta1,fuerza bruta (F),delta1(ccomisiones_mantenimiento / ctarjeta_visa),0.0004113639996119,2.39645391759269
+gp_235,fórmula gplearn,"add(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(Visa_Finiciomora, div(Master_mconsumospesos, div(div(log(ctrx_quarter), mcaja_ahorro), add(Visa_mconsumototal, add(mtarjeta_visa_consumo, add(mpayroll, log(ctrx_quarter))))))), ctrx_quarter))), ctrx_quarter), Visa_status)",0.0004102099894611,2.38973108295172
+r2_005655_delta2,fuerza bruta (F),delta2((cpayroll2_trx - ctrx_quarter) + (cliente_antiguedad * mcuenta_corriente)),0.0004074301548165,2.37353679849614
+r2_017933_delta2,fuerza bruta (F),delta2((Visa_status / mcaja_ahorro) + (mcomisiones_mantenimiento / ctrx_quarter)),0.0004047420981221,2.35787717830068
+r2_068843_delta1,fuerza bruta (F),delta1((cproductos / mcaja_ahorro) / (ccaja_seguridad + cpayroll_trx)),0.0003952514569065,2.30258822656226
+r2_076330,fuerza bruta (F),(active_quarter / ctrx_quarter) / (ctarjeta_visa_transacciones + mpayroll),0.0003933740019494,2.29165087110257
+r1_52248_delta1,fuerza bruta (F),delta1(ccomisiones_mantenimiento / mpayroll),0.0003889178593529,2.2656910389522
+r2_068113_delta1,fuerza bruta (F),delta1((cliente_edad / mcaja_ahorro) / (mpayroll + mcuenta_debitos_automaticos)),0.0003843644677879,2.23916467042029
+gp_284,fórmula gplearn,"add(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(Visa_Finiciomora, div(Master_mconsumospesos, div(div(div(mcuenta_corriente_adicional_delta2, mpayroll), mcaja_ahorro), add(Visa_mconsumototal, add(mtarjeta_visa_consumo, add(mpayroll, log(ctrx_quarter))))))))), ctrx_quarter), Visa_status)",0.0003830956996666,2.23177329845392
+r2_055847_delta2,fuerza bruta (F),delta2((ctrx_quarter / ctarjeta_visa) * (mplazo_fijo_dolares + ctrx_quarter)),0.0003821350525048,2.22617692478873
+r1_25367,fuerza bruta (F),mcaja_ahorro * Visa_msaldototal,0.0003590534542271,2.09171210368346
+r2_052220_delta1,fuerza bruta (F),delta1((mcaja_ahorro / ctarjeta_visa) * (mcomisiones_mantenimiento / mcaja_ahorro)),0.0003537505721972,2.06081948199793
+gp_305,fórmula gplearn,"add(add(sqrt(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(cos(ccheques_emitidos_rechazados_lag1), mcaja_ahorro), add(mtarjeta_visa_consumo, add(mpayroll, log(log(ctrx_quarter))))))), ctrx_quarter)), div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(div(mcuenta_corriente_adicional_delta2, mpayroll), mcaja_ahorro), add(mtarjeta_visa_consumo, add(mpayroll, div(mcuenta_corriente_adicional_delta2, mpayroll))))))), Visa_status)",0.000352283406673,2.0522723204289
+r1_03500,fuerza bruta (F),ctarjeta_visa_transacciones + mpayroll,0.000351684218571,2.04878167303206
+r2_059145,fuerza bruta (F),(mforex_sell + ctrx_quarter) / (cdescubierto_preacordado * ctarjeta_visa),0.0003460119276199,2.01573701213762
+r1_03624,fuerza bruta (F),mtarjeta_visa_consumo + cpayroll_trx,0.0003396559855884,1.97870965389554
+r2_071362,fuerza bruta (F),(mcaja_ahorro / tcuentas) / (mcaja_ahorro + cdescubierto_preacordado),0.0003387904950543,1.97366762741042
+gp_333,fórmula gplearn,"add(cdescubierto_preacordado_delta2, add(cdescubierto_preacordado_delta2, add(ctarjeta_visa_delta2, div(ctarjeta_master_delta1, div(tan(div(cliente_edad, mprestamos_personales)), add(add(mtarjeta_visa_consumo, mpayroll), mcaja_ahorro))))))",0.0003386397079483,1.97278919771989
+r2_071721,fuerza bruta (F),(ctrx_quarter / tcuentas) / (mcaja_ahorro + cdescubierto_preacordado),0.0003334532139792,1.94257460966058
+gp_237,fórmula gplearn,"add(div(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(div(mcuenta_corriente_adicional_delta2, mpayroll), mcaja_ahorro), add(Visa_mconsumototal, add(mpayroll, add(mtarjeta_visa_consumo, add(mpayroll, log(log(log(ctrx_quarter)))))))))), ctrx_quarter), ctrx_quarter), Visa_status)",0.0003295387045794,1.91977013139906
+gp_449,fórmula gplearn,"max(sub(div(abs(ctarjeta_master_delta1), log(mautoservicio)), ctarjeta_visa), div(max(sub(max(sub(div(Visa_Finiciomora, mcaja_ahorro), ctarjeta_visa_transacciones), max(sub(div(abs(ctarjeta_master_delta1), log(mextraccion_autoservicio)), ctarjeta_visa), div(Visa_Finiciomora, ctrx_quarter))), Visa_cconsumos), Visa_Finiciomora), log(ctrx_quarter)))",0.0003277430226305,1.9093091551223
+r2_037476_delta2,fuerza bruta (F),delta2((cproductos + ctrx_quarter) * (mplazo_fijo_dolares + ctrx_quarter)),0.0003170061262836,1.846759983737
+r2_071743_delta2,fuerza bruta (F),delta2((ctrx_quarter / tcuentas) / (ccaja_seguridad + cpayroll_trx)),0.0003161949028718,1.84203409735647
+gp_004,fórmula gplearn,"add(inv(inv(div(inv(ctrx_quarter), max(max(max(sqrt(Visa_mpagospesos), mprestamos_personales_delta1), mprestamos_personales_delta1), mcaja_ahorro)))), Visa_status)",0.0003114335699267,1.81429633955543
+gp_041,fórmula gplearn,"min(cos(Visa_status), add(min(cos(sqrt(Visa_status)), add(log(sqrt(max(log(Visa_mpagospesos), log(mcaja_ahorro)))), inv(cdescubierto_preacordado_delta2))), inv(cdescubierto_preacordado_delta2)))",0.0003103389720442,1.80791961872899
+gp_044,fórmula gplearn,"min(cos(sqrt(Visa_status)), add(min(cos(log(Visa_status)), add(log(sqrt(max(log(Visa_mpagospesos), log(mcaja_ahorro)))), inv(cdescubierto_preacordado_delta2))), inv(cdescubierto_preacordado_delta2)))",0.0003078715676731,1.79354543703811
+gp_261,fórmula gplearn,"add(div(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(div(mcuenta_corriente_adicional_delta2, mpayroll), mcaja_ahorro), add(mtarjeta_visa_consumo, add(Visa_mconsumototal, add(Visa_mconsumototal, log(log(ctrx_quarter)))))))), ctrx_quarter), ctrx_quarter), Visa_status)",0.0003071861829893,1.78955264036147
+r2_009084,fuerza bruta (F),(cliente_edad * mcaja_ahorro) + (cproductos * cdescubierto_preacordado),0.0003059346100651,1.78226144122855
+r2_056360_delta2,fuerza bruta (F),delta2((cproductos + ctrx_quarter) / (cproductos * ctrx_quarter)),0.0003024191557747,1.76178170986101
+r2_001406_lag1,fuerza bruta (F),lag1((ctarjeta_visa_transacciones + mpayroll) + (mtarjeta_master_consumo * ccomisiones_mantenimiento)),0.0003005826378644,1.75108283843552
+gp_462,fórmula gplearn,"max(Master_status, div(neg(cdescubierto_preacordado_delta2), max(cprestamos_personales_delta1, max(min(ctarjeta_visa, sub(max(max(cprestamos_personales_delta1, min(ctarjeta_visa, sub(mcaja_ahorro, Visa_mpagospesos))), add(mautoservicio, matm)), Visa_mpagospesos)), add(mautoservicio, matm)))))",0.000299101186681,1.74245245392091
+r2_019083_delta2,fuerza bruta (F),delta2((cproductos + ctrx_quarter) - (ctrx_quarter / cdescubierto_preacordado)),0.000297002629075,1.73022703652668
+r2_023372,fuerza bruta (F),(cprestamos_hipotecarios - ctrx_quarter) - (mpayroll / cproductos),0.0002966356449564,1.72808912331708
+gp_314,fórmula gplearn,"add(sqrt(add(div(Visa_Finiciomora, div(Master_mconsumospesos, div(div(log(ctrx_quarter), mcaja_ahorro), add(Visa_mconsumototal, add(mtarjeta_visa_consumo, add(mpayroll, log(ctrx_quarter))))))), Visa_status)), Visa_status)",0.0002955121128162,1.72154384224852
+gp_478,fórmula gplearn,"max(Master_status, div(max(div(neg(cdescubierto_preacordado_delta2), max(max(cprestamos_personales_delta1, min(ctarjeta_visa, sub(mcaja_ahorro, Visa_mpagospesos))), add(mautoservicio, matm))), Master_status), max(max(cprestamos_personales_delta1, min(ctarjeta_visa, sub(mcaja_ahorro, Visa_mpagospesos))), max(mautoservicio, matm))))",0.0002955109533836,1.72153708782444
+gp_445,fórmula gplearn,"max(sub(max(sub(div(abs(ctarjeta_master_delta1), log(mautoservicio)), ctarjeta_visa), div(max(sub(div(ccuenta_corriente_delta1, mcaja_ahorro), Visa_cconsumos), Visa_Finiciomora), log(ctrx_quarter))), ctarjeta_visa), div(max(sub(div(Visa_Finiciomora, mcaja_ahorro), Visa_cconsumos), Visa_Finiciomora), ctrx_quarter))",0.0002926108667571,1.70464225997382
+r2_076424_delta1,fuerza bruta (F),delta1((ctarjeta_visa / ccuenta_corriente) / (ctarjeta_visa_transacciones + mpayroll)),0.0002885714820175,1.68111030435093
+r2_039575_delta1,fuerza bruta (F),delta1((mpayroll + ctrx_quarter) * (cforex_buy - ctrx_quarter)),0.0002872428290587,1.67337006555653
+r1_03223,fuerza bruta (F),mautoservicio + mtarjeta_visa_consumo,0.0002821060741534,1.6434452388139
+r2_067347,fuerza bruta (F),(ctarjeta_debito * ctrx_quarter) / (mcaja_ahorro + cdescubierto_preacordado),0.0002819011112942,1.64225120130127
+r2_011861,fuerza bruta (F),(ctarjeta_visa * ctrx_quarter) + (cprestamos_prendarios / cdescubierto_preacordado),0.0002815046009672,1.63994127936516
+gp_042,fórmula gplearn,"min(cos(log(Visa_status)), add(min(cos(sqrt(Visa_status)), add(log(sqrt(max(log(Visa_mpagospesos), log(mcaja_ahorro)))), inv(cdescubierto_preacordado_delta2))), inv(cdescubierto_preacordado_delta2)))",0.0002793248090242,1.62724262088697
+r2_091793_delta1,fuerza bruta (F),delta1((mcaja_ahorro / cproductos) / (mcaja_ahorro / ccaja_ahorro)),0.0002793207446079,1.62721894310687
+r2_039051_lag1,fuerza bruta (F),lag1((mtarjeta_visa_consumo + mpayroll) * (mcaja_ahorro + mpagomiscuentas)),0.0002786391075596,1.62324797876317
+r2_058976_delta2,fuerza bruta (F),delta2((mforex_sell + ctrx_quarter) / (ccaja_seguridad + cpayroll_trx)),0.0002772838394209,1.61535268981314
+gp_369,fórmula gplearn,"max(sub(div(abs(ctarjeta_master_delta1), mautoservicio), ctarjeta_visa), div(max(sub(div(Visa_Finiciomora, mcaja_ahorro), ctarjeta_visa_transacciones), Visa_Finiciomora), log(ctrx_quarter)))",0.0002691096992325,1.56773318422729
+gp_003,fórmula gplearn,"add(inv(inv(div(inv(ctrx_quarter), max(max(sqrt(Visa_mpagospesos), mprestamos_personales_delta1), mcaja_ahorro)))), Visa_status)",0.0002683793001108,1.56347815014961
+gp_396,fórmula gplearn,"max(sub(max(sub(div(Master_status, mcaja_ahorro), Visa_cconsumos), max(sub(div(abs(ctarjeta_master_delta1), mextraccion_autoservicio), ctarjeta_visa), Visa_Finiciomora)), ctarjeta_visa_transacciones), max(sub(div(Visa_cconsumos, mextraccion_autoservicio), ctarjeta_visa), div(Visa_Finiciomora, ctrx_quarter)))",0.0002671999059749,1.55660743783647
+r2_065857,fuerza bruta (F),(ccuenta_corriente * ctrx_quarter) / (mcaja_ahorro + cdescubierto_preacordado),0.0002604211049253,1.51711665996748
+r2_029214_lag1,fuerza bruta (F),lag1((mcaja_ahorro * ctrx_quarter) - (cliente_vip - mcuenta_corriente)),0.00025701829644,1.49729316123399
+r2_047909_lag2,fuerza bruta (F),lag2((mcaja_ahorro * ctrx_quarter) * (mpayroll + Visa_msaldototal)),0.0002564722692758,1.49411220972139
+r2_032851_lag1,fuerza bruta (F),lag1((ccaja_ahorro / ctrx_quarter) - (ccaja_seguridad + cpayroll_trx)),0.0002557041587134,1.48963748279286
+gp_466,fórmula gplearn,"max(Master_status, div(div(neg(cdescubierto_preacordado_delta2), max(max(cprestamos_personales_delta1, min(ctarjeta_visa, sub(mcaja_ahorro, Visa_mpagospesos))), add(mautoservicio, matm))), max(max(cprestamos_personales_delta1, min(ctarjeta_visa, sub(mcaja_ahorro, Visa_mpagospesos))), add(mautoservicio, matm))))",0.0002553388401893,1.48750927271875
+r2_064000_delta2,fuerza bruta (F),delta2((ctrx_quarter - Visa_delinquency) / (mpayroll + mpagomiscuentas)),0.0002552261239558,1.48685262979527
+r2_039752_lag2,fuerza bruta (F),lag2((mpayroll + ctrx_quarter) * (mcaja_ahorro / cproductos)),0.0002520525190076,1.4683643857624
+r2_070600_delta1,fuerza bruta (F),delta1((ccaja_ahorro / ctrx_quarter) / (Visa_msaldototal / ctarjeta_visa)),0.0002489736032108,1.45042776556712
+r2_016530,fuerza bruta (F),(ctrx_quarter / ccuenta_corriente) + (mpayroll / cliente_edad),0.0002471664968878,1.43990023512841
+r2_020970,fuerza bruta (F),(mpayroll + ctrx_quarter) - (tcuentas / mcaja_ahorro),0.0002464615999775,1.43579376746544
+gp_036,fórmula gplearn,"min(cos(log(Visa_status)), add(min(cos(log(Visa_status)), add(min(cos(Visa_status), add(log(sqrt(max(max(log(Visa_mpagospesos), log(mcaja_ahorro)), cextraccion_autoservicio))), inv(cdescubierto_preacordado_delta2))), cdescubierto_preacordado_delta2)), inv(cdescubierto_preacordado_delta2)))",0.0002446532701994,1.42525910963126
+gp_366,fórmula gplearn,"max(sub(div(abs(ctarjeta_master_delta1), log(mautoservicio)), ctarjeta_visa), div(max(sub(div(max(sub(div(Visa_Finiciomora, mcaja_ahorro), Visa_cconsumos), Visa_Finiciomora), log(ctrx_quarter)), Visa_cconsumos), Visa_Finiciomora), ctrx_quarter))",0.0002418745854276,1.40907152390865
+gp_472,fórmula gplearn,"max(Master_status, div(max(div(neg(cdescubierto_preacordado_delta2), max(max(cprestamos_personales_delta1, min(ctarjeta_visa, sub(mcaja_ahorro, Visa_mpagospesos))), add(mautoservicio, matm))), Master_status), max(max(cprestamos_personales_delta1, min(ctarjeta_visa, sub(mcaja_ahorro, Visa_mpagospesos))), add(mautoservicio, matm))))",0.0002414313613628,1.4064894650808
+r2_062062,fuerza bruta (F),(ctarjeta_master_debitos_automaticos - ctrx_quarter) / (mcaja_ahorro + cdescubierto_preacordado),0.0002347691206201,1.36767772427987
+r2_039446_lag2,fuerza bruta (F),lag2((mpayroll + ctrx_quarter) * (mcaja_ahorro + mpagomiscuentas)),0.000232350507644,1.35358778314008
+r2_000404_lag1,fuerza bruta (F),lag1((mcaja_ahorro + mtarjeta_visa_consumo) + (mcuenta_corriente + mpayroll)),0.0002317023351492,1.34981177085912
+gp_378,fórmula gplearn,"max(sub(div(abs(ctarjeta_master_delta1), log(mautoservicio)), ctarjeta_visa), div(max(sub(div(Master_status, mcaja_ahorro), Visa_cconsumos), Visa_Finiciomora), ctrx_quarter))",0.0002313293641307,1.3476389801937
+r1_03625,fuerza bruta (F),mtarjeta_visa_consumo + mpayroll,0.0002295125618443,1.33705496467264
+gp_488,fórmula gplearn,"max(Master_status, div(neg(cdescubierto_preacordado_delta2), max(cprestamos_personales_delta1, max(min(ctarjeta_visa, sub(mcaja_ahorro, Visa_mpagospesos)), add(mautoservicio, matm)))))",0.0002288355826124,1.3331111350374
+r2_011565_lag2,fuerza bruta (F),lag2((ctarjeta_visa * ctrx_quarter) + (ccaja_seguridad + mpayroll)),0.0002287623108398,1.33268428089695
+r1_20131,fuerza bruta (F),cforex_sell - ctrx_quarter,0.0002259183573629,1.31611646393322
+r1_02334,fuerza bruta (F),mcaja_ahorro + mcuenta_debitos_automaticos,0.0002255718048228,1.31409757751304
+gp_481,fórmula gplearn,"max(Master_status, div(neg(cdescubierto_preacordado_delta2), max(max(cprestamos_personales_delta1, min(ctarjeta_visa, sub(mcaja_ahorro, Visa_mpagospesos))), add(mautoservicio, matm))))",0.0002245850578644,1.30834915612403
+r2_076348,fuerza bruta (F),(cproductos / mcaja_ahorro) / (ctarjeta_visa_transacciones + mpayroll),0.0002234805274129,1.30191457183832
+gp_037,fórmula gplearn,"min(cos(Visa_status), add(log(sqrt(max(max(log(Visa_mpagospesos), log(mcaja_ahorro)), cextraccion_autoservicio))), inv(cdescubierto_preacordado_delta2)))",0.0002228099435543,1.29800799927347
+gp_367,fórmula gplearn,"max(Visa_status, div(max(max(max(sub(div(Visa_cconsumos, mextraccion_autoservicio), ctarjeta_visa), Visa_Finiciomora), sub(div(Master_status, mcaja_ahorro), Visa_cconsumos)), Visa_Finiciomora), log(ctrx_quarter)))",0.0002223779562008,1.29549140135412
+r2_039457_delta1,fuerza bruta (F),delta1((mpayroll + ctrx_quarter) * (mplazo_fijo_dolares + ctrx_quarter)),0.0002216686113949,1.29135902190261
+gp_421,fórmula gplearn,"max(sub(div(abs(ctarjeta_master_delta1), mautoservicio), ctarjeta_visa), div(max(sub(div(ccuenta_corriente_delta1, mcaja_ahorro), Visa_cconsumos), Visa_Finiciomora), log(ctrx_quarter)))",0.0002206808696148,1.28560480505159
+r2_020065_lag2,fuerza bruta (F),lag2((ctarjeta_visa_transacciones + mpayroll) - (ctransferencias_emitidas - ctrx_quarter)),0.0002204716141282,1.28438576028554
+gp_417,fórmula gplearn,"max(sub(div(abs(ctarjeta_master_delta1), log(mautoservicio)), ctarjeta_visa), div(max(max(sub(div(abs(ctarjeta_master_delta1), log(mautoservicio)), ctarjeta_visa), div(max(sub(div(ccuenta_corriente_delta1, mcaja_ahorro), Visa_cconsumos), Visa_Finiciomora), log(ctrx_quarter))), Visa_Finiciomora), log(ctrx_quarter)))",0.0002190235200169,1.27594970168698
+r1_36678,fuerza bruta (F),ccaja_ahorro / ctrx_quarter,0.0002181521558372,1.27087345752332
+r2_071385_delta2,fuerza bruta (F),delta2((mcaja_ahorro / tcuentas) / (ccaja_seguridad + mpayroll)),0.0002155198876857,1.25553884066409
+r2_032975_delta1,fuerza bruta (F),delta1((ccaja_ahorro / ctrx_quarter) - (cliente_antiguedad * cdescubierto_preacordado)),0.0002132463969364,1.24229432773142
+r2_074988_delta2,fuerza bruta (F),delta2((ccuenta_corriente - mcuenta_corriente) / (cproductos + ctrx_quarter)),0.0002130870218269,1.24136586752136
+r2_086738_delta1,fuerza bruta (F),delta1((ctarjeta_visa / ccuenta_corriente) / (ctarjeta_visa * ctrx_quarter)),0.0002124321250851,1.23755068227432
+r2_039690_lag1,fuerza bruta (F),lag1((mpayroll + ctrx_quarter) * (cproductos / ctarjeta_visa)),0.0002112135408957,1.23045166326136
+r1_25736,fuerza bruta (F),cdescubierto_preacordado * ctrx_quarter,0.000210965231868,1.22900510706595
+r1_03354,fuerza bruta (F),ctarjeta_visa + cprestamos_personales,0.0002108096384472,1.22809867756989
+r2_048161_lag2,fuerza bruta (F),lag2((mcaja_ahorro * ctrx_quarter) * (ctrx_quarter / cliente_edad)),0.0002098095333881,1.22227243684576
+r2_070811_delta1,fuerza bruta (F),delta1((mcaja_ahorro / ctarjeta_visa) / (mcaja_ahorro * Visa_msaldopesos)),0.0002079095683841,1.21120394621145
+gp_385,fórmula gplearn,"max(sub(div(abs(ctarjeta_master_delta1), log(mautoservicio)), ctarjeta_visa), div(max(sub(div(Visa_Finiciomora, log(mcaja_ahorro)), Visa_cconsumos), Visa_Finiciomora), ctrx_quarter))",0.0002076685117074,1.20979963951998
+r2_014498,fuerza bruta (F),(mcaja_ahorro / ctarjeta_visa) + (mpayroll2 + ctrx_quarter),0.0002065593022259,1.20333779694294
+gp_226,fórmula gplearn,"add(sqrt(div(add(sqrt(sqrt(sqrt(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(log(ctrx_quarter), mcaja_ahorro), max(mtarjeta_visa_consumo, add(Visa_mconsumototal, add(mpayroll, log(ctrx_quarter))))))), ctrx_quarter)))), Visa_status), ctrx_quarter)), Visa_status)",0.0002049216927931,1.1937976924506
+r2_001606_lag1,fuerza bruta (F),lag1((mtarjeta_visa_consumo + mpayroll) + (mcuentas_saldo + mpayroll)),0.0002037317470775,1.18686551055171
+r2_069215_delta2,fuerza bruta (F),delta2((cproductos / ctrx_quarter) / (mpayroll + mpagomiscuentas)),0.0002013261230622,1.17285123827427
+r2_011650_lag2,fuerza bruta (F),lag2((ctarjeta_visa * ctrx_quarter) + (ccaja_seguridad - ctrx_quarter)),0.0002013053032754,1.172729949927
+r1_24512,fuerza bruta (F),cproductos * ctrx_quarter,0.0001982334042456,1.1548342068106
+r2_048189,fuerza bruta (F),(mcaja_ahorro * ctrx_quarter) * (ctrx_quarter / ccaja_ahorro),0.000196078411929,1.14228002174744
+gp_469,fórmula gplearn,"max(div(max(div(neg(cdescubierto_preacordado_delta2), max(max(cprestamos_personales_delta1, min(ctarjeta_visa, sub(mcaja_ahorro, Visa_mpagospesos))), add(mautoservicio, matm))), Master_status), max(max(cprestamos_personales_delta1, min(ctarjeta_visa, sub(mcaja_ahorro, Visa_mpagospesos))), add(mautoservicio, matm))), Master_status)",0.0001944413705126,1.13274322630748
+gp_391,fórmula gplearn,"max(sub(div(sub(div(abs(ctarjeta_master_delta1), log(mautoservicio)), ctarjeta_visa), log(mautoservicio)), ctarjeta_visa), div(max(sub(div(Visa_Finiciomora, mcaja_ahorro), Visa_cconsumos), Visa_Finiciomora), ctrx_quarter))",0.0001939052685621,1.12962009540455
+gp_141,fórmula gplearn,"max(Visa_status, div(sqrt(cdescubierto_preacordado_delta2), div(add(mpayroll, max(div(Visa_cconsumos_delta2, div(div(Visa_status, cprestamos_personales), mcaja_ahorro)), log(ctarjeta_visa_transacciones))), div(div(cliente_vip_delta2, cprestamos_personales), mcaja_ahorro))))",0.000192755246637,1.12292049468494
+r1_02727_delta2,fuerza bruta (F),delta2(cdescubierto_preacordado + ccaja_seguridad),0.0001922621837665,1.12004809348181
+r2_049645_delta2,fuerza bruta (F),delta2((cliente_edad / mcaja_ahorro) * (mcaja_ahorro / cproductos)),0.0001909155136886,1.11220289364195
+r2_038697_lag1,fuerza bruta (F),lag1((ctarjeta_visa_transacciones + mpayroll) * (mforex_sell + ctrx_quarter)),0.0001900852029219,1.10736581141851
+r2_014419_delta2,fuerza bruta (F),delta2((ccaja_ahorro / ctrx_quarter) + (Visa_status / cdescubierto_preacordado)),0.0001898453278294,1.10596838819793
+gp_229,fórmula gplearn,"add(sqrt(div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(div(mcuenta_corriente_adicional_delta2, mpayroll), mcaja_ahorro), add(Visa_mconsumototal, log(log(ctrx_quarter)))))), max(mtarjeta_visa_consumo, div(Visa_madelantopesos, div(div(cos(cinversion2_delta2), mcaja_ahorro), add(Visa_mconsumototal, add(mpayroll, add(mtarjeta_visa_consumo, cos(ctrx_quarter)))))))))), ctrx_quarter)), Visa_status)",0.0001893015722818,1.10280067028036
+r2_077147_lag2,fuerza bruta (F),lag2((ccuenta_corriente / mcaja_ahorro) / (mpayroll + ctrx_quarter)),0.0001889365076022,1.1006739390096
+r2_011822_lag1,fuerza bruta (F),lag1((ctarjeta_visa * ctrx_quarter) + (mcaja_ahorro / cliente_antiguedad)),0.0001870656642828,1.08977510049656
+gp_386,fórmula gplearn,"max(sub(div(abs(ctarjeta_master_delta1), log(mautoservicio)), ctarjeta_visa), div(max(sub(div(Visa_Finiciomora, mcaja_ahorro), Visa_cconsumos), Visa_Finiciomora), ctrx_quarter))",0.0001859666331766,1.08337255335429
+r2_072436,fuerza bruta (F),(ctrx_quarter / ccuenta_corriente) / (mcaja_ahorro + cdescubierto_preacordado),0.0001852725601237,1.07932914146556
+gp_279,fórmula gplearn,"add(div(Visa_Finiciomora, div(Visa_madelantopesos, div(div(div(mcuenta_corriente_adicional_delta2, mpayroll), mcaja_ahorro), add(mtarjeta_visa_consumo, add(Visa_mconsumototal, add(mpayroll, log(log(ctrx_quarter)))))))), Visa_status)",0.0001838001094814,1.07075119076135
+gp_045,fórmula gplearn,"min(cos(Visa_status), add(min(cos(log(Visa_status)), add(log(sqrt(max(log(Visa_mpagospesos), log(mcaja_ahorro)))), cdescubierto_preacordado_delta2)), inv(cdescubierto_preacordado_delta2)))",0.0001836961834562,1.07014575632734
+r2_069356_delta2,fuerza bruta (F),delta2((cproductos / ctrx_quarter) / (mcaja_ahorro * Visa_msaldototal)),0.0001836542429579,1.06990142655717
+r2_037889_lag2,fuerza bruta (F),lag2((mcaja_ahorro + mtarjeta_visa_consumo) * (mpayroll + ctrx_quarter)),0.0001832610539792,1.06761085356288
+gp_051,fórmula gplearn,"min(cos(sqrt(Visa_status)), add(log(sqrt(max(log(Visa_mpagospesos), log(mcaja_ahorro)))), tan(cdescubierto_preacordado_delta2)))",0.0001814783252234,1.05722533777894
+r1_03222,fuerza bruta (F),mautoservicio + ctarjeta_visa_transacciones,0.0001809835177622,1.054342773238
+r2_029716,fuerza bruta (F),(cdescubierto_preacordado * ctrx_quarter) - (ctrx_quarter * Visa_status),0.0001808530489954,1.05358271064687
+gp_043,fórmula gplearn,"min(cos(sqrt(Visa_status)), add(min(cos(sqrt(Visa_status)), add(log(sqrt(max(log(Visa_mpagospesos), log(mcaja_ahorro)))), inv(cdescubierto_preacordado_delta2))), inv(cdescubierto_preacordado_delta2)))",0.0001802668452913,1.05016770553096
+r2_076359_delta2,fuerza bruta (F),delta2((ccuenta_corriente / ctrx_quarter) / (ctarjeta_visa_transacciones + mpayroll)),0.0001796937176609,1.04682887676525
+r2_011849,fuerza bruta (F),(ctarjeta_visa * ctrx_quarter) + (ctrx_quarter / ccaja_ahorro),0.0001791328261495,1.04356133108526
+r2_032637_delta2,fuerza bruta (F),delta2((tcuentas / ctrx_quarter) - (cdescubierto_preacordado * ctarjeta_visa)),0.0001730241592804,1.00797450612359
+gp_404,fórmula gplearn,"max(sub(div(abs(ctarjeta_master_delta1), log(mautoservicio)), ctarjeta_visa), div(max(sub(sub(div(Master_status, mcaja_ahorro), Visa_cconsumos), Visa_cconsumos), Visa_Finiciomora), log(ctrx_quarter)))",0.0001724181790178,1.00444429012115

@@ -1,0 +1,501 @@
+nombre,etapa,expresion,gain_canarito,gain_sobre_corte
+r2_037874,ronda 2,(mcaja_ahorro + mtarjeta_visa_consumo) * (mplazo_fijo_dolares + ctrx_quarter),0.0892174589804837,1162.71882432564
+r1_03625,ronda 1,mtarjeta_visa_consumo + mpayroll,0.0689602342562072,935.696826920729
+r2_037889_lag1,lag/delta,lag1((mcaja_ahorro + mtarjeta_visa_consumo) * (mpayroll + ctrx_quarter)),0.0370776182902749,589.151804054248
+r2_002297_lag1,lag/delta,lag1((mpayroll + ctrx_quarter) + (mcaja_ahorro / cliente_antiguedad)),0.0434269650296538,563.896306757416
+r2_037889_lag2,lag/delta,lag2((mcaja_ahorro + mtarjeta_visa_consumo) * (mpayroll + ctrx_quarter)),0.0331105155098748,531.651655909386
+r2_037874_lag1,lag/delta,lag1((mcaja_ahorro + mtarjeta_visa_consumo) * (mplazo_fijo_dolares + ctrx_quarter)),0.0362445272303121,528.217947423147
+r2_068117_delta1,lag/delta,delta1((cliente_edad / mcaja_ahorro) / (mpayroll + Visa_msaldopesos)),0.034169246384574,490.935166910955
+r1_24512,ronda 1,cproductos * ctrx_quarter,0.0350951036107103,476.192945734375
+r2_038001_lag1,lag/delta,lag1((mcaja_ahorro + mtarjeta_visa_consumo) * (ccallcenter_transacciones - ctrx_quarter)),0.029185445087346,463.747630463255
+r2_011817,ronda 2,(ctarjeta_visa * ctrx_quarter) + (mcaja_ahorro / cliente_edad),0.0377105636501257,459.795146583588
+r2_001624,ronda 2,(mtarjeta_visa_consumo + mpayroll) + (mpayroll + mcuenta_debitos_automaticos),0.0352601906357091,459.525387406714
+r2_000437,ronda 2,(mcaja_ahorro + mtarjeta_visa_consumo) + (mpayroll + mpagomiscuentas),0.037481808237839,457.005991022297
+r1_02385,ronda 1,mcaja_ahorro + ctrx_quarter,0.0329854746546234,447.568142737669
+r2_001912,ronda 2,(mtarjeta_visa_consumo + mpayroll) + (mcaja_ahorro / tcuentas),0.036608487166593,446.357813135231
+r2_037874_lag2,lag/delta,lag2((mcaja_ahorro + mtarjeta_visa_consumo) * (mplazo_fijo_dolares + ctrx_quarter)),0.0292935493396203,427.422188150291
+r2_039626_lag1,lag/delta,lag1((mpayroll + ctrx_quarter) * (mcaja_ahorro * ctarjeta_debito)),0.0277511630475464,404.437952533719
+r1_02306,ronda 1,mcaja_ahorro + mtarjeta_visa_consumo,0.0292489908908371,396.869127003091
+r2_000436_lag2,lag/delta,lag2((mcaja_ahorro + mtarjeta_visa_consumo) + (mpayroll + mcuenta_debitos_automaticos)),0.0246766255745072,396.229676491445
+r2_020384_lag1,lag/delta,lag1((mtarjeta_visa_consumo + mpayroll) - (active_quarter - mcaja_ahorro)),0.0296587998698584,385.117580702457
+r2_001927_lag1,lag/delta,lag1((mtarjeta_visa_consumo + mpayroll) + (mcuentas_saldo / ccaja_ahorro)),0.0234252878135669,372.220525811735
+r2_068852_delta1,lag/delta,delta1((cproductos / mcaja_ahorro) / (mpayroll + Visa_msaldopesos)),0.0256748451067484,368.889738627216
+r2_068485_delta1,lag/delta,delta1((cliente_antiguedad / mcaja_ahorro) / (mpayroll + Visa_msaldopesos)),0.0255107462630968,366.532007575988
+r1_03500,ronda 1,ctarjeta_visa_transacciones + mpayroll,0.0268721079725472,364.618050297884
+r2_001601_lag1,lag/delta,lag1((mtarjeta_visa_consumo + mpayroll) + (mcaja_ahorro + mpagomiscuentas)),0.0274873583832704,356.921554712828
+r1_48688,ronda 1,ctrx_quarter / cdescubierto_preacordado,0.0259919053647295,352.67489499881
+r2_000437_lag1,lag/delta,lag1((mcaja_ahorro + mtarjeta_visa_consumo) + (mpayroll + mpagomiscuentas)),0.0218365441259592,346.975883547876
+r2_000806_lag2,lag/delta,lag2((mautoservicio + mtarjeta_visa_consumo) + (mcaja_ahorro + mplazo_fijo_dolares)),0.0225245245486716,328.655345175832
+r2_039051_lag1,lag/delta,lag1((mtarjeta_visa_consumo + mpayroll) * (mcaja_ahorro + mpagomiscuentas)),0.02456179228405,318.933269844232
+r1_06380,ronda 1,mpayroll + ctrx_quarter,0.022623718105869,306.973163202461
+r2_048988,ronda 2,(ctarjeta_visa * ctrx_quarter) * (cproductos + mpayroll),0.0245399287106198,299.209002107096
+r2_003082_lag1,lag/delta,lag1((mforex_sell + ctrx_quarter) + (mcaja_ahorro / cliente_antiguedad)),0.0201895609935313,294.237207168165
+r2_000505,ronda 2,(mcaja_ahorro + mtarjeta_visa_consumo) + (cdescubierto_preacordado - cforex_buy),0.021232181565265,276.706571443978
+r2_073532_delta1,lag/delta,delta1((ctarjeta_debito / mcaja_ahorro) / (mpayroll + Visa_msaldopesos)),0.0190822123274679,274.168443417736
+r2_011565_lag1,lag/delta,lag1((ctarjeta_visa * ctrx_quarter) + (ccaja_seguridad + mpayroll)),0.017106732409659,271.820648827041
+r2_068851_delta1,lag/delta,delta1((cproductos / mcaja_ahorro) / (mpayroll + Visa_msaldototal)),0.0224917302092663,270.095568417235
+r2_011822_lag1,lag/delta,lag1((ctarjeta_visa * ctrx_quarter) + (mcaja_ahorro / cliente_antiguedad)),0.0169647587010937,269.564730826194
+r2_000813_lag2,lag/delta,lag2((mautoservicio + mtarjeta_visa_consumo) + (mcuentas_saldo + mpayroll)),0.0175449751105395,251.721007437794
+r2_039444_lag1,lag/delta,lag1((mpayroll + ctrx_quarter) * (mcaja_ahorro + mplazo_fijo_dolares)),0.0170682449032267,248.747989775347
+r2_069582_delta1,lag/delta,delta1((tcuentas / mcaja_ahorro) / (mpayroll + Visa_msaldototal)),0.016761765879715,240.828850518496
+r2_000806,ronda 2,(mautoservicio + mtarjeta_visa_consumo) + (mcaja_ahorro + mplazo_fijo_dolares),0.0184247138370017,240.118490886197
+r2_003082_lag2,lag/delta,lag2((mforex_sell + ctrx_quarter) + (mcaja_ahorro / cliente_antiguedad)),0.0164426161231799,239.914217318123
+r2_037889,ronda 2,(mcaja_ahorro + mtarjeta_visa_consumo) * (mpayroll + ctrx_quarter),0.019626529872905,239.301201211545
+r2_001599_lag1,lag/delta,lag1((mtarjeta_visa_consumo + mpayroll) + (mcaja_ahorro + mplazo_fijo_dolares)),0.0150186041419757,238.640941156201
+r2_074236_delta1,lag/delta,delta1((Visa_Fvencimiento / mcaja_ahorro) / (mpayroll + Visa_msaldototal)),0.0165555003091203,237.865278504406
+r2_068116_delta1,lag/delta,delta1((cliente_edad / mcaja_ahorro) / (mpayroll + Visa_msaldototal)),0.0165455404808316,237.722178188165
+r2_021054,ronda 2,(mpayroll + ctrx_quarter) - (mcomisiones_mantenimiento / mcaja_ahorro),0.0181234998872225,236.192946115477
+r2_000436,ronda 2,(mcaja_ahorro + mtarjeta_visa_consumo) + (mpayroll + mcuenta_debitos_automaticos),0.0193625693774791,236.082799179355
+r2_038826,ronda 2,(ctarjeta_visa_transacciones + mpayroll) * (cproductos * ctrx_quarter),0.0192858375036173,235.147227292463
+r2_048161_lag1,lag/delta,lag1((mcaja_ahorro * ctrx_quarter) * (ctrx_quarter / cliente_edad)),0.0161212602245931,234.946890922259
+r2_074515_delta1,lag/delta,delta1((Visa_Fvencimiento / mcaja_ahorro) / (ctrx_quarter / ctarjeta_visa)),0.0194025748448966,232.998948179241
+r2_010608_lag1,lag/delta,lag1((mcaja_ahorro * ctrx_quarter) + (mtarjeta_visa_consumo * ctrx_quarter)),0.0146477118458709,232.74757811305
+r2_001784,ronda 2,(mtarjeta_visa_consumo + mpayroll) + (mcaja_ahorro * ctarjeta_visa_transacciones),0.0190328447230092,232.062551769616
+r2_068485_delta2,lag/delta,delta2((cliente_antiguedad / mcaja_ahorro) / (mpayroll + Visa_msaldopesos)),0.0157263717595607,231.512772820029
+r2_069874_delta2,lag/delta,delta2((tcuentas / mcaja_ahorro) / (ctrx_quarter / ctarjeta_visa)),0.0197151682102312,230.09129078808
+r2_000410,ronda 2,(mcaja_ahorro + mtarjeta_visa_consumo) + (mcaja_ahorro + mpagomiscuentas),0.0174266523766555,227.111341152955
+r2_016532_lag1,lag/delta,lag1((ctrx_quarter / ccuenta_corriente) + (mcaja_ahorro / cliente_antiguedad)),0.0142805050439062,226.912776423664
+r2_070084_delta1,lag/delta,delta1((tcuentas / ctrx_quarter) / (mcaja_ahorro * Visa_mfinanciacion_limite)),0.017170862317569,226.04737881258
+r2_068117_delta2,lag/delta,delta2((cliente_edad / mcaja_ahorro) / (mpayroll + Visa_msaldopesos)),0.0153540683081762,226.031978795934
+r2_001599,ronda 2,(mtarjeta_visa_consumo + mpayroll) + (mcaja_ahorro + mplazo_fijo_dolares),0.0185110888166471,225.700916985464
+r2_017136,ronda 2,(ctrx_quarter / ccaja_ahorro) + (mcaja_ahorro * ctarjeta_visa),0.0172295135259046,224.542146116543
+r2_003353,ronda 2,(ctransferencias_recibidas + ctrx_quarter) + (mcaja_ahorro * ctarjeta_visa),0.0172042079837719,224.212353825509
+r2_037852,ronda 2,(mcaja_ahorro + mtarjeta_visa_consumo) * (cproductos + mpayroll),0.0183618821018874,223.881678113283
+r2_037867,ronda 2,(mcaja_ahorro + mtarjeta_visa_consumo) * (ctarjeta_visa + ctrx_quarter),0.0181515417091735,221.317052121541
+r2_001601_lag2,lag/delta,lag2((mtarjeta_visa_consumo + mpayroll) + (mcaja_ahorro + mpagomiscuentas)),0.0152815905213432,219.247809532292
+r1_25736,ronda 1,cdescubierto_preacordado * ctrx_quarter,0.0161370996635177,218.958550731692
+r2_089609_delta1,lag/delta,delta1((ctarjeta_visa / ctrx_quarter) / (mcaja_ahorro / ctarjeta_visa)),0.0180465051908149,216.714367107675
+r2_019236_lag1,lag/delta,lag1((mcaja_ahorro + mtarjeta_visa_consumo) - (ctarjeta_master - ctrx_quarter)),0.0134100571605936,213.081630723475
+r2_014498,ronda 2,(mcaja_ahorro / ctarjeta_visa) + (mpayroll2 + ctrx_quarter),0.0162448394710397,211.709466588347
+r2_068779_delta1,lag/delta,delta1((cliente_antiguedad / mcaja_ahorro) / (ctrx_quarter / ctarjeta_visa)),0.0175170071588647,210.355804623386
+r2_039237_lag1,lag/delta,lag1((mtarjeta_visa_consumo + mpayroll) * (mcaja_ahorro * ctrx_quarter)),0.0161372037628405,209.5405377061
+r2_076330_delta1,lag/delta,delta1((active_quarter / ctrx_quarter) / (ctarjeta_visa_transacciones + mpayroll)),0.0158647513086222,208.852961633625
+r2_038842_lag1,lag/delta,lag1((ctarjeta_visa_transacciones + mpayroll) * (mcaja_ahorro * ctrx_quarter)),0.0160476401291351,208.377559767582
+r2_000806_lag1,lag/delta,lag1((mautoservicio + mtarjeta_visa_consumo) + (mcaja_ahorro + mplazo_fijo_dolares)),0.0138896584760143,202.424129965554
+r2_047909_lag1,lag/delta,lag1((mcaja_ahorro * ctrx_quarter) * (mpayroll + Visa_msaldototal)),0.0127328117171647,202.320411605786
+r2_017136_lag1,lag/delta,lag1((ctrx_quarter / ccaja_ahorro) + (mcaja_ahorro * ctarjeta_visa)),0.0138012389219784,201.13552727395
+r2_000437_lag2,lag/delta,lag2((mcaja_ahorro + mtarjeta_visa_consumo) + (mpayroll + mpagomiscuentas)),0.0124512973363569,199.929017871076
+r1_26381,ronda 1,ctarjeta_visa * ctrx_quarter,0.0147252026349041,199.801023442787
+r2_001783_lag2,lag/delta,lag2((mtarjeta_visa_consumo + mpayroll) + (mcaja_ahorro * ctarjeta_visa)),0.0123716258422698,198.64974205468
+r2_001597_lag2,lag/delta,lag2((mtarjeta_visa_consumo + mpayroll) + (mcaja_ahorro + cdescubierto_preacordado)),0.0123598450381741,198.460579067967
+r2_020387_lag2,lag/delta,lag2((mtarjeta_visa_consumo + mpayroll) - (cliente_vip - mcaja_ahorro)),0.0123234348772971,197.875945394221
+r2_001599_lag2,lag/delta,lag2((mtarjeta_visa_consumo + mpayroll) + (mcaja_ahorro + mplazo_fijo_dolares)),0.0122866069811112,197.284604193718
+r2_003478_lag1,lag/delta,lag1((ctransferencias_recibidas + ctrx_quarter) + (mcaja_ahorro / cproductos)),0.0134752757177192,196.385027602782
+r2_033977_lag1,lag/delta,lag1((mcaja_ahorro / tcuentas) - (internet - mtarjeta_visa_consumo)),0.0134596717000981,196.157618865816
+r2_051947_lag1,lag/delta,lag1((mcaja_ahorro / ctarjeta_visa) * (mpayroll + Visa_msaldopesos)),0.0122807724746958,195.137648864154
+r2_000322_lag1,lag/delta,lag1((cproductos + ctrx_quarter) + (mcaja_ahorro / cproductos)),0.0132626012579722,193.28556748614
+r2_020065_lag2,lag/delta,lag2((ctarjeta_visa_transacciones + mpayroll) - (ctransferencias_emitidas - ctrx_quarter)),0.0132438856558966,193.241540006874
+r1_02305,ronda 1,mcaja_ahorro + ctarjeta_visa_transacciones,0.0142081850743468,192.785796535662
+r2_070283_delta1,lag/delta,delta1((ccaja_ahorro / ctrx_quarter) / (mcaja_ahorro + mpagomiscuentas)),0.0158393160957818,190.208981008847
+r2_037878_lag1,lag/delta,lag1((mcaja_ahorro + mtarjeta_visa_consumo) * (minversion1_pesos + ctrx_quarter)),0.0146151131977638,189.776291054026
+r2_001747_lag1,lag/delta,lag1((mtarjeta_visa_consumo + mpayroll) + (active_quarter * mcuentas_saldo)),0.0145328002029211,188.707462187945
+r2_001606_lag1,lag/delta,lag1((mtarjeta_visa_consumo + mpayroll) + (mcuentas_saldo + mpayroll)),0.0144753172164918,187.961049360645
+r2_073884_delta1,lag/delta,delta1((Visa_status / mcaja_ahorro) / (mpayroll + Visa_msaldototal)),0.0155481365203895,186.712304132709
+r2_038655_lag2,lag/delta,lag2((ctarjeta_visa_transacciones + mpayroll) * (mcaja_ahorro + mpagomiscuentas)),0.0115756999565168,185.86965365601
+r2_025290_lag1,lag/delta,lag1((ccomisiones_mantenimiento - ctrx_quarter) - (mcaja_ahorro / cliente_antiguedad)),0.0142063084430261,184.46798799338
+r2_023843_lag1,lag/delta,lag1((cseguro_auto - ctrx_quarter) - (mcaja_ahorro + mplazo_fijo_dolares)),0.0126500670816073,184.358659892339
+r1_02706_delta2,lag/delta,delta2(cdescubierto_preacordado + ctarjeta_master),0.0123968786112112,182.498276492161
+r2_070282_delta2,lag/delta,delta2((ccaja_ahorro / ctrx_quarter) / (mcaja_ahorro + mpayroll)),0.0123516104329134,181.83186966683
+r2_091742_delta1,lag/delta,delta1((ccuenta_corriente / ctrx_quarter) / (mcaja_ahorro / ccaja_ahorro)),0.013343205568748,175.657843385465
+r2_001747_lag2,lag/delta,lag2((mtarjeta_visa_consumo + mpayroll) + (active_quarter * mcuentas_saldo)),0.0121833246127505,174.796414707991
+r2_074237_delta1,lag/delta,delta1((Visa_Fvencimiento / mcaja_ahorro) / (mpayroll + Visa_msaldopesos)),0.0121562984312134,174.658648662542
+r2_039077,ronda 2,(mtarjeta_visa_consumo + mpayroll) * (mpayroll + ctrx_quarter),0.0143011944094215,174.370763609056
+r2_022583_lag2,lag/delta,lag2((ccaja_ahorro - ctrx_quarter) - (mcaja_ahorro / cliente_edad)),0.0120700405918872,173.171107879188
+r2_037878_lag2,lag/delta,lag2((mcaja_ahorro + mtarjeta_visa_consumo) * (minversion1_pesos + ctrx_quarter)),0.0120460334937979,172.826673596517
+r2_011538_lag1,lag/delta,lag1((ctarjeta_visa * ctrx_quarter) + (cproductos + mpayroll)),0.0108750507869802,172.801169162784
+r2_051946_lag1,lag/delta,lag1((mcaja_ahorro / ctarjeta_visa) * (mpayroll + Visa_msaldototal)),0.010718147902434,170.308031206403
+r2_046927_lag1,lag/delta,lag1((cproductos * ctrx_quarter) * (mcaja_ahorro * ctrx_quarter)),0.0130705153812109,169.719789210413
+r2_022977_lag2,lag/delta,lag2((cprestamos_prendarios - ctrx_quarter) - (mcaja_ahorro / cliente_antiguedad)),0.011609243693376,166.559969431476
+r2_022588_lag2,lag/delta,lag2((ccaja_ahorro - ctrx_quarter) - (mcaja_ahorro / cliente_antiguedad)),0.011572506626356,166.032895926822
+r2_039046_lag2,lag/delta,lag2((mtarjeta_visa_consumo + mpayroll) * (mcaja_ahorro + mcaja_ahorro_dolares)),0.0115332513766447,165.4696935887
+r2_039446_lag1,lag/delta,lag1((mpayroll + ctrx_quarter) * (mcaja_ahorro + mpagomiscuentas)),0.0127394237389448,165.420585843459
+r2_038250,ronda 2,(mautoservicio + mtarjeta_visa_consumo) * (cproductos + mpayroll),0.0126591649817511,164.979473667208
+r2_069145_delta1,lag/delta,delta1((cproductos / mcaja_ahorro) / (ctrx_quarter / ctarjeta_visa)),0.0136522675229602,163.945455618124
+r1_48154,ronda 1,ctrx_quarter / ccaja_ahorro,0.0120483747203111,163.480100045227
+r2_093513_delta1,lag/delta,delta1((ccaja_ahorro / mcaja_ahorro) / (ctrx_quarter / ctarjeta_visa)),0.0113777129790269,163.47212805212
+r2_051946,ronda 2,(mcaja_ahorro / ctarjeta_visa) * (mpayroll + Visa_msaldototal),0.0131967273689505,160.904282718405
+r2_001785_lag2,lag/delta,lag2((mtarjeta_visa_consumo + mpayroll) + (mcaja_ahorro * mtarjeta_visa_consumo)),0.0109589329588773,159.901794445248
+r2_001773_lag2,lag/delta,lag2((mtarjeta_visa_consumo + mpayroll) + (ccuenta_corriente * mcuenta_corriente)),0.011064158938909,158.739537503306
+r2_020970,ronda 2,(mpayroll + ctrx_quarter) - (tcuentas / mcaja_ahorro),0.0119490830746267,155.725392575219
+r2_039044_lag2,lag/delta,lag2((mtarjeta_visa_consumo + mpayroll) * (tcuentas + mcaja_ahorro)),0.010457418827827,150.034524754514
+r2_037868,ronda 2,(mcaja_ahorro + mtarjeta_visa_consumo) * (ctarjeta_visa_transacciones + mpayroll),0.0122525569687076,149.392257292127
+r2_091742_delta2,lag/delta,delta2((ccuenta_corriente / ctrx_quarter) / (mcaja_ahorro / ccaja_ahorro)),0.0140303817219024,148.176678359868
+r2_011829,ronda 2,(ctarjeta_visa * ctrx_quarter) + (mpayroll / cproductos),0.0121116896304368,147.674698280015
+r2_039690,ronda 2,(mpayroll + ctrx_quarter) * (cproductos / ctarjeta_visa),0.0119964475055697,146.269580865502
+r2_047910_lag1,lag/delta,lag1((mcaja_ahorro * ctrx_quarter) * (mpayroll + Visa_msaldopesos)),0.0090809401438227,144.293309952032
+r2_073531_delta1,lag/delta,delta1((ctarjeta_debito / mcaja_ahorro) / (mpayroll + Visa_msaldototal)),0.0099144485585503,142.448311652533
+r2_077145_delta1,lag/delta,delta1((tcuentas / mcaja_ahorro) / (mpayroll + ctrx_quarter)),0.0107921391851772,142.074097938211
+r2_048995_lag1,lag/delta,lag1((ctarjeta_visa * ctrx_quarter) * (mcaja_ahorro + mpayroll)),0.0088618616191898,140.812220443895
+r2_084449_delta1,lag/delta,delta1((mcuenta_corriente / ctrx_quarter) / (cproductos * ctrx_quarter)),0.0097712527220248,140.390909767974
+r2_058028_lag1,lag/delta,lag1((mtarjeta_visa_consumo + mpayroll) / (ccuenta_corriente / mcaja_ahorro)),0.0095614303257554,139.345702290637
+r2_052220_delta1,lag/delta,delta1((mcaja_ahorro / ctarjeta_visa) * (mcomisiones_mantenimiento / mcaja_ahorro)),0.0105444109353754,138.812856860749
+r2_039752_lag2,lag/delta,lag2((mpayroll + ctrx_quarter) * (mcaja_ahorro / cproductos)),0.0095000316025117,138.614964269644
+r2_009084,ronda 2,(cliente_edad * mcaja_ahorro) + (cproductos * cdescubierto_preacordado),0.0104082348972189,135.644421857461
+r2_058028,ronda 2,(mtarjeta_visa_consumo + mpayroll) / (ccuenta_corriente / mcaja_ahorro),0.0103251686389679,134.561868025078
+r2_039053_lag1,lag/delta,lag1((mtarjeta_visa_consumo + mpayroll) * (mcaja_ahorro + matm)),0.0103397074885721,134.260426943869
+r2_038265,ronda 2,(mautoservicio + mtarjeta_visa_consumo) * (ctarjeta_visa_transacciones + mpayroll),0.010295971307649,134.181356327789
+r2_001784_lag1,lag/delta,lag1((mtarjeta_visa_consumo + mpayroll) + (mcaja_ahorro * ctarjeta_visa_transacciones)),0.0084381551943699,134.079657348345
+r2_017632_delta2,lag/delta,delta2((ctarjeta_debito / mcaja_ahorro) + (Visa_status / cdescubierto_preacordado)),0.0126450382238052,133.545886268514
+r2_011565,ronda 2,(ctarjeta_visa * ctrx_quarter) + (ccaja_seguridad + mpayroll),0.0108718234988906,132.557331300633
+r2_018251_delta1,lag/delta,delta1((Visa_Fvencimiento / mcaja_ahorro) + (cproductos / ctarjeta_visa)),0.0099371789307091,130.818895902511
+r2_074996_delta2,lag/delta,delta2((mcuenta_corriente - mcomisiones_mantenimiento) / (cproductos + ctrx_quarter)),0.0088114455218906,129.716009294092
+r2_081120_delta1,lag/delta,delta1((Visa_fechaalta / mcaja_ahorro) / (ctarjeta_master_debitos_automaticos - ctrx_quarter)),0.0107541786085864,129.143287649339
+r2_093580_delta2,lag/delta,delta2((Visa_mlimitecompra / mcaja_ahorro) / (ctrx_quarter / ctarjeta_visa)),0.0087632607949594,129.006667056101
+r2_064520_delta1,lag/delta,delta1((ctrx_quarter - Visa_status) / (mcaja_ahorro * ctarjeta_visa)),0.0095781799239695,126.092820824338
+r1_25257,ronda 1,mcaja_ahorro * ctarjeta_visa_transacciones,0.0092284839100847,125.218007234046
+r2_070307_delta2,lag/delta,delta2((ccaja_ahorro / ctrx_quarter) / (mpayroll + mpagomiscuentas)),0.0084414722957188,124.269519234608
+r2_055835_lag1,lag/delta,lag1((ctrx_quarter / ctarjeta_visa) * (mcaja_ahorro + mpayroll)),0.0075566072413314,120.072134998152
+r2_069875_delta1,lag/delta,delta1((tcuentas / mcaja_ahorro) / (Visa_msaldototal / ctarjeta_visa)),0.0099809468571125,119.857809498505
+r2_020150,ronda 2,(ctarjeta_visa_transacciones + mpayroll) - (active_quarter / mcaja_ahorro),0.0091894498431318,119.760710962895
+r2_011565_lag2,lag/delta,lag2((ctarjeta_visa * ctrx_quarter) + (ccaja_seguridad + mpayroll)),0.0074191250940437,119.128019630829
+r2_014980,ronda 2,(mcaja_ahorro / cliente_edad) + (cproductos * cdescubierto_preacordado),0.0091359381980462,119.063325072592
+r2_068484_delta1,lag/delta,delta1((cliente_antiguedad / mcaja_ahorro) / (mpayroll + Visa_msaldototal)),0.0081955843106781,117.752101003669
+r1_02059,ronda 1,mcuenta_corriente + mpayroll,0.0086251299620167,117.031312672948
+r2_032637_delta2,lag/delta,delta2((tcuentas / ctrx_quarter) - (cdescubierto_preacordado * ctarjeta_visa)),0.0108100278622543,114.166104198431
+r1_35902_delta1,lag/delta,delta1(cproductos / cdescubierto_preacordado),0.0078155142744893,114.036171376608
+r1_49333,ronda 1,ctrx_quarter / ctarjeta_visa,0.0083760745987009,113.651969263001
+r2_069582_delta2,lag/delta,delta2((tcuentas / mcaja_ahorro) / (mpayroll + Visa_msaldototal)),0.0077010858215264,113.370061418185
+r2_041015_lag2,lag/delta,lag2((ccaja_ahorro - ctrx_quarter) * (mcaja_ahorro + mpayroll)),0.0078857234803503,113.13793529734
+r2_069919_delta2,lag/delta,delta2((tcuentas / ctrx_quarter) / (mcaja_ahorro + mpayroll)),0.0076247657647917,112.246530305823
+r2_055828,ronda 2,(ctrx_quarter / ctarjeta_visa) * (cproductos + mpayroll),0.009080725747158,110.718939784025
+r2_068484_delta2,lag/delta,delta2((cliente_antiguedad / mcaja_ahorro) / (mpayroll + Visa_msaldototal)),0.0074231057229457,109.277830584834
+r2_039062,ronda 2,(mtarjeta_visa_consumo + mpayroll) * (mplazo_fijo_dolares + ctrx_quarter),0.0088984267952777,108.496215825839
+r2_071362,ronda 2,(mcaja_ahorro / tcuentas) / (mcaja_ahorro + cdescubierto_preacordado),0.0083141113270739,108.352937395836
+r2_068481_delta1,lag/delta,delta1((cliente_antiguedad / mcaja_ahorro) / (mpayroll + mcuenta_debitos_automaticos)),0.0082084263251079,108.060574981626
+r2_021055_lag1,lag/delta,lag1((mpayroll + ctrx_quarter) - (Visa_status / mcaja_ahorro)),0.0073643399051933,107.325900104287
+r1_02836,ronda 1,mcuentas_saldo + mtarjeta_visa_consumo,0.0078141870088721,106.027916929657
+r1_04989,ronda 1,mplazo_fijo_dolares + ctrx_quarter,0.0078007527646235,105.845632460193
+r2_056360_delta2,lag/delta,delta2((cproductos + ctrx_quarter) / (cproductos * ctrx_quarter)),0.0090503771292165,105.624914460516
+r2_020970_lag1,lag/delta,lag1((mpayroll + ctrx_quarter) - (tcuentas / mcaja_ahorro)),0.0072473469940341,105.620877025826
+r2_080652_delta2,lag/delta,delta2((mcuenta_corriente / ctarjeta_visa) / (cpayroll2_trx - ctrx_quarter)),0.0090111534852348,105.167144139871
+r2_001625,ronda 2,(mtarjeta_visa_consumo + mpayroll) + (mpayroll + mpagomiscuentas),0.0080177618011049,104.490787808057
+r2_039237_lag2,lag/delta,lag2((mtarjeta_visa_consumo + mpayroll) * (mcaja_ahorro * ctrx_quarter)),0.0063787324867365,102.422557817473
+r1_48714_delta1,lag/delta,delta1(Visa_status / cdescubierto_preacordado),0.0069717916816394,101.72541474392
+r2_038250_lag1,lag/delta,lag1((mautoservicio + mtarjeta_visa_consumo) * (cproductos + mpayroll)),0.0069733593377032,101.627854947576
+r2_003077,ronda 2,(mforex_sell + ctrx_quarter) + (mcaja_ahorro / cliente_edad),0.0077084367636125,100.459535987644
+r2_011829_lag1,lag/delta,lag1((ctarjeta_visa * ctrx_quarter) + (mpayroll / cproductos)),0.0063047435554732,100.180411015794
+r2_032851_lag1,lag/delta,lag1((ccaja_ahorro / ctrx_quarter) - (ccaja_seguridad + cpayroll_trx)),0.0062650668829665,99.5499610499096
+r2_048161_lag2,lag/delta,lag2((mcaja_ahorro * ctrx_quarter) * (ctrx_quarter / cliente_edad)),0.0068205748046022,99.5190092408115
+r2_046760_lag2,lag/delta,lag2((cproductos * ctrx_quarter) * (mcaja_ahorro + mpayroll)),0.0061860665782255,99.3289439694302
+r2_039707,ronda 2,(mpayroll + ctrx_quarter) * (mcaja_ahorro / cdescubierto_preacordado),0.0076115970554149,99.1974808590827
+r2_077547_delta2,lag/delta,delta2((ccaja_ahorro / mcaja_ahorro) / (mpagomiscuentas + ctrx_quarter)),0.0084321322148647,98.4095172166541
+r2_069583_delta2,lag/delta,delta2((tcuentas / mcaja_ahorro) / (mpayroll + Visa_msaldopesos)),0.0065970192392898,97.1167564766848
+r2_060932_delta1,lag/delta,delta1((cseguro_vida - ctrx_quarter) / (mpayroll + mpagomiscuentas)),0.0073532065888262,96.8019569739867
+r2_021054_lag1,lag/delta,lag1((mpayroll + ctrx_quarter) - (mcomisiones_mantenimiento / mcaja_ahorro)),0.0066314761098468,96.6453411537235
+r2_001598_lag1,lag/delta,lag1((mtarjeta_visa_consumo + mpayroll) + (mcaja_ahorro + ctarjeta_visa)),0.0060330854829573,95.8638488716006
+r2_062090_delta1,lag/delta,delta1((ctarjeta_master_debitos_automaticos - ctrx_quarter) / (mpayroll + mpagomiscuentas)),0.0072730589112521,95.7468455824638
+r1_02841,ronda 1,mcuentas_saldo + mprestamos_personales,0.0070469979466497,95.6182021293458
+r1_02703_delta1,lag/delta,delta1(cdescubierto_preacordado + ctarjeta_visa),0.0065429352377949,95.467970229251
+r2_065565_delta2,lag/delta,delta2((cproductos * ctrx_quarter) / (ccaja_ahorro - cpayroll_trx)),0.0064832701244098,95.4422206464036
+r2_055863,ronda 2,(ctrx_quarter / ctarjeta_visa) * (mpayroll + Visa_msaldopesos),0.0077565137154794,94.5731650652372
+r2_073814_delta1,lag/delta,delta1((ctarjeta_debito / mcaja_ahorro) / (Visa_msaldopesos / ctarjeta_visa)),0.0078542061971977,94.3185014029875
+r2_070306_delta1,lag/delta,delta1((ccaja_ahorro / ctrx_quarter) / (mpayroll + mcuenta_debitos_automaticos)),0.0065239812245298,93.7349268795827
+r1_25258,ronda 1,mcaja_ahorro * mtarjeta_visa_consumo,0.0069022020255979,93.6535179118325
+r2_029716,ronda 2,(cdescubierto_preacordado * ctrx_quarter) - (ctrx_quarter * Visa_status),0.0071754595385117,93.5135563594075
+r2_039534_lag1,lag/delta,lag1((mpayroll + ctrx_quarter) * (mcaja_ahorro - Visa_mpagospesos)),0.0063975583334181,93.236286679215
+r2_047910,ronda 2,(mcaja_ahorro * ctrx_quarter) * (mpayroll + Visa_msaldopesos),0.0076319987757226,93.0549866177211
+r2_039457_delta1,lag/delta,delta1((mpayroll + ctrx_quarter) * (mplazo_fijo_dolares + ctrx_quarter)),0.0076775863533975,92.1975335334138
+r2_039635,ronda 2,(mpayroll + ctrx_quarter) * (cdescubierto_preacordado * ctarjeta_visa),0.0074426411621403,90.7461982235301
+r2_011692,ronda 2,(ctarjeta_visa * ctrx_quarter) + (cliente_antiguedad * mpayroll),0.0074147459604959,90.4060792465755
+r1_14286_delta1,lag/delta,delta1(cdescubierto_preacordado - Visa_status),0.0061386320675252,89.5687825374735
+r2_074994_delta2,lag/delta,delta2((mcuenta_corriente - cprestamos_prendarios) / (cproductos + ctrx_quarter)),0.0060464928581305,89.0122876925684
+r2_070663_delta1,lag/delta,delta1((mcaja_ahorro / ctarjeta_visa) / (ccaja_seguridad + cpayroll_trx)),0.0061736252691833,88.7011003362517
+r2_046760_lag1,lag/delta,lag1((cproductos * ctrx_quarter) * (mcaja_ahorro + mpayroll)),0.0055822562226487,88.7003123695556
+r1_25367,ronda 1,mcaja_ahorro * Visa_msaldototal,0.0065133019012627,88.3766708092313
+r2_040866,ronda 2,(ctransferencias_recibidas + ctrx_quarter) * (cproductos / ctarjeta_visa),0.0067577452025278,88.0697303729997
+r2_068116_delta2,lag/delta,delta2((cliente_edad / mcaja_ahorro) / (mpayroll + Visa_msaldototal)),0.0059629919017238,87.7830443396575
+r1_05325,ronda 1,minversion1_pesos + ctrx_quarter,0.0064466032851656,87.4716610726021
+r2_076359_delta1,lag/delta,delta1((ccuenta_corriente / ctrx_quarter) / (ctarjeta_visa_transacciones + mpayroll)),0.0060857006241564,87.4378210764166
+r2_074994_delta1,lag/delta,delta1((mcuenta_corriente - cprestamos_prendarios) / (cproductos + ctrx_quarter)),0.0060042068797336,86.266939384438
+r2_025784_lag1,lag/delta,lag1((ctransferencias_recibidas - ctrx_quarter) - (ccaja_seguridad + mpayroll)),0.0058516147210141,85.2798519733527
+r2_029214_lag1,lag/delta,lag1((mcaja_ahorro * ctrx_quarter) - (cliente_vip - mcuenta_corriente)),0.0058340601296464,85.024016101603
+r1_20131,ronda 1,cforex_sell - ctrx_quarter,0.0062654746237015,85.013990856944
+r2_049023,ronda 2,(ctarjeta_visa * ctrx_quarter) * (mpayroll + Visa_msaldopesos),0.0069205892457672,84.3809542658947
+r1_02784,ronda 1,cdescubierto_preacordado + ctrx_quarter,0.0061841192526045,83.9101088384232
+r2_000404_lag1,lag/delta,lag1((mcaja_ahorro + mtarjeta_visa_consumo) + (mcuenta_corriente + mpayroll)),0.0064192622043084,83.353700785796
+r2_086738_delta1,lag/delta,delta1((ctarjeta_visa / ccuenta_corriente) / (ctarjeta_visa * ctrx_quarter)),0.0057954758142121,83.2679437572601
+r2_072679,ronda 2,(ctrx_quarter / ccuenta_corriente) / (ctarjeta_visa / ctrx_quarter),0.0063837562444574,83.1957515956682
+r2_062090_delta2,lag/delta,delta2((ctarjeta_master_debitos_automaticos - ctrx_quarter) / (mpayroll + mpagomiscuentas)),0.0076871246802008,81.184719263353
+r2_071743_delta1,lag/delta,delta1((ctrx_quarter / tcuentas) / (ccaja_seguridad + cpayroll_trx)),0.0061626985860768,81.1294060851736
+r2_083322_delta1,lag/delta,delta1((ccaja_ahorro / mcaja_ahorro) / (ctrx_quarter - Visa_status)),0.0061227319273541,80.6032613711179
+r2_070275_delta1,lag/delta,delta1((ccaja_ahorro / ctrx_quarter) / (cproductos + mpayroll)),0.0056054725455868,80.5380244214238
+r2_001784_lag2,lag/delta,lag2((mtarjeta_visa_consumo + mpayroll) + (mcaja_ahorro * ctarjeta_visa_transacciones)),0.0049976353588617,80.246443561947
+r2_081473_delta1,lag/delta,delta1((ctrx_quarter / cproductos) / (ccomisiones_mantenimiento - ctrx_quarter)),0.006661672664675,79.9977702130573
+r2_002189_lag1,lag/delta,lag1((mpayroll + ctrx_quarter) + (ctarjeta_visa * ctrx_quarter)),0.0050161554524712,79.7051474855688
+r2_069583_delta1,lag/delta,delta1((tcuentas / mcaja_ahorro) / (mpayroll + Visa_msaldopesos)),0.0055447642527834,79.6657828880611
+r2_074975_delta1,lag/delta,delta1((cliente_vip - mcuenta_corriente) / (cproductos + ctrx_quarter)),0.006631545489155,79.635983168611
+r2_000436_lag1,lag/delta,lag1((mcaja_ahorro + mtarjeta_visa_consumo) + (mpayroll + mcuenta_debitos_automaticos)),0.0061048545992704,79.2711385534064
+r2_068851_delta2,lag/delta,delta2((cproductos / mcaja_ahorro) / (mpayroll + Visa_msaldototal)),0.0053322307118255,78.4974141705862
+r2_051946_lag2,lag/delta,lag2((mcaja_ahorro / ctarjeta_visa) * (mpayroll + Visa_msaldototal)),0.0048602055126806,78.0397486745856
+r2_021055,ronda 2,(mpayroll + ctrx_quarter) - (Visa_status / mcaja_ahorro),0.0059851441514532,78.0008739401489
+r2_032975_delta1,lag/delta,delta1((ccaja_ahorro / ctrx_quarter) - (cliente_antiguedad * cdescubierto_preacordado)),0.0059192654398603,77.9247082895344
+r1_02334,ronda 1,mcaja_ahorro + mcuenta_debitos_automaticos,0.0057129954929013,77.5175985490373
+r1_48607_delta1,lag/delta,delta1(ctarjeta_visa / cdescubierto_preacordado),0.0052578094630446,76.71669962275
+r1_13229_delta2,lag/delta,delta2(ccuenta_corriente - cdescubierto_preacordado),0.0058253029639719,76.6877307290314
+r2_048189,ronda 2,(mcaja_ahorro * ctrx_quarter) * (ctrx_quarter / ccaja_ahorro),0.005852835078201,76.2765673766433
+r2_074986_delta2,lag/delta,delta2((tcuentas - mcuenta_corriente) / (cproductos + ctrx_quarter)),0.006497636227507,75.8324499550869
+r2_014419_delta2,lag/delta,delta2((ccaja_ahorro / ctrx_quarter) + (Visa_status / cdescubierto_preacordado)),0.0051353257592156,75.5987155859623
+r2_010943_lag2,lag/delta,lag2((cdescubierto_preacordado * ctrx_quarter) + (cliente_edad * mpayroll)),0.0052583318029565,75.4422602792577
+r2_052999_lag2,lag/delta,lag2((ctrx_quarter / tcuentas) * (mcaja_ahorro + mpayroll)),0.0052401990461293,75.1821062586669
+r2_041015_lag1,lag/delta,lag1((ccaja_ahorro - ctrx_quarter) * (mcaja_ahorro + mpayroll)),0.0057641023416977,74.8464927271719
+r2_070283_delta2,lag/delta,delta2((ccaja_ahorro / ctrx_quarter) / (mcaja_ahorro + mpagomiscuentas)),0.0063855078350553,74.5238247240932
+r1_26423_delta1,lag/delta,delta1(ctarjeta_visa * Visa_fechaalta),0.0051021110782428,74.4449044383592
+r1_02727_delta2,lag/delta,delta2(cdescubierto_preacordado + ccaja_seguridad),0.0055411202768494,72.9465818956252
+r2_058976_delta1,lag/delta,delta1((mforex_sell + ctrx_quarter) / (ccaja_seguridad + cpayroll_trx)),0.0054761902775178,72.091805013501
+r1_25337,ronda 1,mcaja_ahorro * ctrx_quarter,0.005307940699024,72.021554496288
+r2_074585_delta1,lag/delta,delta1((ctrx_quarter / ctarjeta_visa) / (mpayroll + mpagomiscuentas)),0.0050026575491859,71.8769296596696
+r2_039051_lag2,lag/delta,lag2((mtarjeta_visa_consumo + mpayroll) * (mcaja_ahorro + mpagomiscuentas)),0.0044638699353471,71.6758348925022
+r2_039052_lag2,lag/delta,lag2((mtarjeta_visa_consumo + mpayroll) * (mcaja_ahorro + mextraccion_autoservicio)),0.0044606362557001,71.6239120784808
+r2_076348,ronda 2,(cproductos / mcaja_ahorro) / (ctarjeta_visa_transacciones + mpayroll),0.0054728281419877,71.3241598192152
+r2_051947,ronda 2,(mcaja_ahorro / ctarjeta_visa) * (mpayroll + Visa_msaldopesos),0.0058449608643443,71.2660956842415
+r2_068852_delta2,lag/delta,delta2((cproductos / mcaja_ahorro) / (mpayroll + Visa_msaldopesos)),0.0048127919490374,70.8505958121066
+r2_041197_lag2,lag/delta,lag2((ccaja_ahorro - ctrx_quarter) * (mcaja_ahorro * ctrx_quarter)),0.0048961562967677,70.2460612129868
+r1_48331_delta1,lag/delta,delta1(Visa_fechaalta / mcaja_ahorro),0.0048089251303654,70.1670281754382
+r2_039707_lag1,lag/delta,lag1((mpayroll + ctrx_quarter) * (mcaja_ahorro / cdescubierto_preacordado)),0.0048078639286795,70.0685099231464
+r2_068843_delta2,lag/delta,delta2((cproductos / mcaja_ahorro) / (ccaja_seguridad + cpayroll_trx)),0.0065708458101476,69.3955535538
+r2_010664_lag2,lag/delta,lag2((mcaja_ahorro * ctrx_quarter) + (mcuenta_corriente / ccaja_ahorro)),0.0047556956797392,69.3903572436603
+r2_039636_delta2,lag/delta,delta2((mpayroll + ctrx_quarter) * (cdescubierto_preacordado * ctrx_quarter)),0.0059115358391668,68.9922042393742
+r2_086531_delta1,lag/delta,delta1((mcaja_ahorro - Visa_fechaalta) / (ctarjeta_visa * ctrx_quarter)),0.0057149246922599,68.6285945481293
+r1_06329,ronda 1,mpayroll + mcuenta_debitos_automaticos,0.0050546333383916,68.5845172510425
+r2_070600_delta1,lag/delta,delta1((ccaja_ahorro / ctrx_quarter) / (Visa_msaldototal / ctarjeta_visa)),0.0052005004687733,68.4624614499991
+r2_069875_delta2,lag/delta,delta2((tcuentas / mcaja_ahorro) / (Visa_msaldototal / ctarjeta_visa)),0.005803340567954,67.7294815811114
+r1_02860,ronda 1,mcuentas_saldo + mpayroll,0.0049834970225252,67.6192939487588
+r2_068113_delta2,lag/delta,delta2((cliente_edad / mcaja_ahorro) / (mpayroll + mcuenta_debitos_automaticos)),0.0057901105718273,67.5750772740602
+r2_073876_delta1,lag/delta,delta1((Visa_status / mcaja_ahorro) / (ccaja_seguridad + cpayroll_trx)),0.0046871764965728,67.3441769767845
+r2_074585_delta2,lag/delta,delta2((ctrx_quarter / ctarjeta_visa) / (mpayroll + mpagomiscuentas)),0.00457077997715,67.2878628738351
+r1_47518_delta2,lag/delta,delta2(cdescubierto_preacordado / tcuentas),0.0050904203446014,67.0133016426339
+r2_070432_delta1,lag/delta,delta1((ccaja_ahorro / ctrx_quarter) / (cproductos * cdescubierto_preacordado)),0.0055624786492233,66.7979216624137
+r2_090676_delta1,lag/delta,delta1((mcuenta_corriente / ctrx_quarter) / (ctrx_quarter / tcuentas)),0.0046358419197709,66.6066146452389
+r2_074898_delta2,lag/delta,delta2((ctrx_quarter / ctarjeta_visa) / (Visa_mpagospesos / Visa_msaldopesos)),0.0044957019312633,66.1826157865302
+r1_52248_delta1,lag/delta,delta1(ccomisiones_mantenimiento / mpayroll),0.0045314913324636,66.1189915380467
+r1_24426_delta2,lag/delta,delta2(cproductos * cdescubierto_preacordado),0.005021527368984,66.1063537987283
+r2_051421_delta1,lag/delta,delta1((tcuentas / ctrx_quarter) * (mcuenta_corriente / ctrx_quarter)),0.0045989843081937,66.0770537211279
+r2_020462,ronda 2,(mtarjeta_visa_consumo + mpayroll) - (ccheques_emitidos - ctrx_quarter),0.0050405600057478,65.6906626886556
+r2_001783_lag1,lag/delta,lag1((mtarjeta_visa_consumo + mpayroll) + (mcaja_ahorro * ctarjeta_visa)),0.0041293972418535,65.6148357655635
+r1_03624,ronda 1,mtarjeta_visa_consumo + cpayroll_trx,0.0047981730604649,65.1046991953841
+r2_080351_delta2,lag/delta,delta2((Visa_fechaalta / mcaja_ahorro) / (cseguro_auto - ctrx_quarter)),0.0061409316632998,64.8551745732065
+r1_52229_delta1,lag/delta,delta1(Visa_mpagominimo / cpayroll_trx),0.0044416650584091,64.8083363434629
+r2_073147_delta2,lag/delta,delta2((ctrx_quarter / ccaja_ahorro) / (mcaja_ahorro + cdescubierto_preacordado)),0.0044007568392101,64.7848997803867
+r2_071003_delta1,lag/delta,delta1((mcaja_ahorro / cliente_edad) / (mcaja_ahorro + ctarjeta_visa)),0.0049059831683757,64.5852616601131
+r2_080351_delta1,lag/delta,delta1((Visa_fechaalta / mcaja_ahorro) / (cseguro_auto - ctrx_quarter)),0.0049050595317587,64.573102361856
+r2_075162_delta2,lag/delta,delta2((cproductos / mprestamos_personales) / (cproductos + ctrx_quarter)),0.0043761627206681,64.4228421700374
+r2_002078_lag2,lag/delta,lag2((mpayroll + ctrx_quarter) + (ccaja_ahorro - cpayroll_trx)),0.0043772146335795,63.8679401733539
+r2_091793_delta1,lag/delta,delta1((mcaja_ahorro / cproductos) / (mcaja_ahorro / ccaja_ahorro)),0.0053096236075457,63.7614711282103
+r2_066259_delta1,lag/delta,delta1((ccaja_ahorro * ctrx_quarter) / (mpayroll + mpagomiscuentas)),0.004746592395302,62.4869473300661
+r2_037476_delta2,lag/delta,delta2((cproductos + ctrx_quarter) * (mplazo_fijo_dolares + ctrx_quarter)),0.0058747100268194,62.0435733934885
+r2_039444,ronda 2,(mpayroll + ctrx_quarter) * (mcaja_ahorro + mplazo_fijo_dolares),0.0047375196075956,61.7413148873497
+r2_039446_lag2,lag/delta,lag2((mpayroll + ctrx_quarter) * (mcaja_ahorro + mpagomiscuentas)),0.0042658198906381,61.2025080488469
+r2_073178_delta2,lag/delta,delta2((ctrx_quarter / ccaja_ahorro) / (mpayroll + Visa_msaldopesos)),0.0057903836591976,61.1529917044073
+r2_038667_lag1,lag/delta,lag1((ctarjeta_visa_transacciones + mpayroll) * (mplazo_fijo_dolares + ctrx_quarter)),0.0038345142033836,60.9292361475023
+r2_011849,ronda 2,(ctarjeta_visa * ctrx_quarter) + (ctrx_quarter / ccaja_ahorro),0.004645214284308,60.5383537382839
+r2_038697_lag1,lag/delta,lag1((ctarjeta_visa_transacciones + mpayroll) * (mforex_sell + ctrx_quarter)),0.0037992162211192,60.3683622054991
+r1_35038,ronda 1,cliente_antiguedad / mcaja_ahorro,0.0044376063958622,60.2122987039837
+r2_011683,ronda 2,(ctarjeta_visa * ctrx_quarter) + (cliente_edad * cpayroll_trx),0.0049077860622594,59.8393657764894
+r2_023372,ronda 2,(cprestamos_hipotecarios - ctrx_quarter) - (mpayroll / cproductos),0.004581257820183,59.7048466464512
+r2_011538,ronda 2,(ctarjeta_visa * ctrx_quarter) + (cproductos + mpayroll),0.0048575383610849,59.2267085555218
+r2_056182_delta1,lag/delta,delta1((cproductos + ctrx_quarter) / (mcaja_ahorro + cdescubierto_preacordado)),0.0049185340064899,59.0650086010313
+r2_011861,ronda 2,(ctarjeta_visa * ctrx_quarter) + (cprestamos_prendarios / cdescubierto_preacordado),0.0045274354376839,59.0034110976597
+r2_069215_delta1,lag/delta,delta1((cproductos / ctrx_quarter) / (mpayroll + mpagomiscuentas)),0.0049086280456479,58.9460512731847
+r2_002240,ronda 2,(mpayroll + ctrx_quarter) + (cproductos / ctarjeta_visa),0.0048336685336069,58.9356699243841
+r2_048988_lag1,lag/delta,lag1((ctarjeta_visa * ctrx_quarter) * (cproductos + mpayroll)),0.0036931915158681,58.6836626683285
+r2_085543_delta2,lag/delta,delta2((cliente_edad / ctrx_quarter) / (mcaja_ahorro * ctrx_quarter)),0.0039520408881102,58.1792137622782
+r2_065510_delta1,lag/delta,delta1((cproductos * ctrx_quarter) / (mpayroll + mpagomiscuentas)),0.0044176260915134,58.1562405016164
+r2_067739_delta2,lag/delta,delta2((ctarjeta_visa * ctrx_quarter) / (ccaja_seguridad + cpayroll_trx)),0.0039444233361721,58.0670734289415
+r2_049080_lag1,lag/delta,lag1((ctarjeta_visa * ctrx_quarter) * (mcaja_ahorro - Visa_mpagospesos)),0.0039821120613396,58.0342253075554
+r2_093578_delta2,lag/delta,delta2((mcomisiones_mantenimiento / mcaja_ahorro) / (ctrx_quarter / ctarjeta_visa)),0.0049719296326315,58.0262716848653
+r1_36542_delta1,lag/delta,delta1(mcuenta_corriente / ctrx_quarter),0.0039748510870841,57.9970535327117
+r2_025625_delta1,lag/delta,delta1((cforex_sell - ctrx_quarter) - (mcuenta_corriente / mcaja_ahorro)),0.0044031067276012,57.9650990147371
+r2_030568_lag1,lag/delta,lag1((ctarjeta_visa * ctrx_quarter) - (mcaja_ahorro / mcuenta_corriente)),0.004437177901189,57.6164654655832
+r2_039634_lag1,lag/delta,lag1((mpayroll + ctrx_quarter) * (mcaja_ahorro * Visa_msaldopesos)),0.0039525380623348,57.6032218362699
+r2_073178_delta1,lag/delta,delta1((ctrx_quarter / ccaja_ahorro) / (mpayroll + Visa_msaldopesos)),0.0043568287692166,57.3558686222169
+r2_039575_delta1,lag/delta,delta1((mpayroll + ctrx_quarter) * (cforex_buy - ctrx_quarter)),0.0047752649386247,57.3445389012078
+r2_085576_delta2,lag/delta,delta2((mcaja_ahorro / Visa_msaldopesos) / (mcaja_ahorro * ctrx_quarter)),0.0053908946566911,56.9339366133903
+r1_03222,ronda 1,mautoservicio + ctarjeta_visa_transacciones,0.0041778943931427,56.6883591541989
+r2_047893_lag2,lag/delta,lag2((mcaja_ahorro * ctrx_quarter) * (mprestamos_hipotecarios + ctrx_quarter)),0.0035259867382477,56.6163546304464
+r1_24652,ronda 1,tcuentas * ctrx_quarter,0.0041637458512246,56.4963826343813
+r1_16690,ronda 1,cinversion1 - ctrx_quarter,0.0041601350213338,56.4473885712398
+r2_075255_delta2,lag/delta,delta2((Visa_fechaalta / mcaja_ahorro) / (cproductos + ctrx_quarter)),0.0053381757249957,56.3771651484259
+r1_02709_delta1,lag/delta,delta1(cdescubierto_preacordado + cprestamos_personales),0.0039227516389093,56.3611122388586
+r2_043352_delta1,lag/delta,delta1((ctarjeta_master_debitos_automaticos - ctrx_quarter) * (mplazo_fijo_dolares + ctrx_quarter)),0.0042795415378948,56.3384138355633
+r2_011763,ronda 2,(ctarjeta_visa * ctrx_quarter) + (cproductos / cdescubierto_preacordado),0.0043132424320809,56.2119592618936
+r1_03351,ronda 1,ctarjeta_visa + ctarjeta_master,0.004142297256876,56.205354306384
+r2_017933_delta2,lag/delta,delta2((Visa_status / mcaja_ahorro) + (mcomisiones_mantenimiento / ctrx_quarter)),0.005314047531523,56.1223441724563
+r2_060155_delta2,lag/delta,delta2((cprestamos_prendarios - ctrx_quarter) / (mpayroll + mpagomiscuentas)),0.0053131786849563,56.1131681713461
+r2_072355_delta2,lag/delta,delta2((mcaja_ahorro / ccuenta_corriente) / (mcaja_ahorro / cproductos)),0.0047944695592263,55.9551751099983
+r2_039221_lag2,lag/delta,lag2((mtarjeta_visa_consumo + mpayroll) * (cproductos * ctrx_quarter)),0.0038962873724013,55.9007565681213
+r2_058976_delta2,lag/delta,delta2((mforex_sell + ctrx_quarter) / (ccaja_seguridad + cpayroll_trx)),0.0052832325902326,55.7969035868205
+r2_020385_lag2,lag/delta,lag2((mtarjeta_visa_consumo + mpayroll) - (active_quarter - mcuentas_saldo)),0.0034693441615524,55.7068514339151
+r1_36678,ronda 1,ccaja_ahorro / ctrx_quarter,0.0040914018560805,55.5147727626461
+r2_053714_lag2,lag/delta,lag2((ctrx_quarter / ccuenta_corriente) * (mcaja_ahorro + mpayroll)),0.0034513453873994,55.4178472328196
+r1_13000_delta2,lag/delta,delta2(cproductos - ccomisiones_mantenimiento),0.0042044614362583,55.3500150084097
+r2_074988_delta2,lag/delta,delta2((ccuenta_corriente - mcuenta_corriente) / (cproductos + ctrx_quarter)),0.0052382181518772,55.3215002737858
+r2_059926,ronda 2,(ccaja_ahorro - ctrx_quarter) / (cdescubierto_preacordado * ctarjeta_visa),0.0042309600397319,55.1396210941402
+r2_039690_lag1,lag/delta,lag1((mpayroll + ctrx_quarter) * (cproductos / ctarjeta_visa)),0.0034350144466317,54.5813094665866
+r2_042953_lag1,lag/delta,lag1((cpayroll2_trx - ctrx_quarter) * (mcaja_ahorro + ctarjeta_visa)),0.0037412662642722,54.5242037320491
+r2_068113_delta1,lag/delta,delta1((cliente_edad / mcaja_ahorro) / (mpayroll + mcuenta_debitos_automaticos)),0.004533036187391,54.4356958890099
+r2_033128,ronda 2,(ccaja_ahorro / ctrx_quarter) - (cpayroll_trx / ccaja_ahorro),0.004175062900947,54.4111464633464
+r2_068779_delta2,lag/delta,delta2((cliente_antiguedad / mcaja_ahorro) / (ctrx_quarter / ctarjeta_visa)),0.0046616214557542,54.4047347951756
+r2_091578_delta2,lag/delta,delta2((cliente_vip - mcaja_ahorro) / (mcaja_ahorro / ccaja_ahorro)),0.0051501002742382,54.3908759563957
+r2_069919_delta1,lag/delta,delta1((tcuentas / ctrx_quarter) / (mcaja_ahorro + mpayroll)),0.0037626635939919,54.0610073384631
+r1_23570_delta1,lag/delta,delta1(cliente_antiguedad * ctarjeta_visa),0.00375471700894,53.9468327963935
+r2_050396_delta2,lag/delta,delta2((cproductos / mcaja_ahorro) * (mcaja_ahorro / ccaja_ahorro)),0.0046033149358329,53.72425252452
+r1_46365,ronda 1,mcuenta_corriente / cliente_edad,0.003926064096112,53.2713636582344
+r2_077145_delta2,lag/delta,delta2((tcuentas / mcaja_ahorro) / (mpayroll + ctrx_quarter)),0.0050405302296689,53.2336925259065
+r2_070084_delta2,lag/delta,delta2((tcuentas / ctrx_quarter) / (mcaja_ahorro * Visa_mfinanciacion_limite)),0.0050393243477661,53.2209570509638
+r2_037466,ronda 2,(cproductos + ctrx_quarter) * (mcuentas_saldo + mprestamos_personales),0.0043581025627319,53.1372170739478
+r2_070310_delta2,lag/delta,delta2((ccaja_ahorro / ctrx_quarter) / (mpayroll + Visa_msaldopesos)),0.0045103733009988,52.6395516232189
+r2_001406_lag1,lag/delta,lag1((ctarjeta_visa_transacciones + mpayroll) + (mtarjeta_master_consumo * ccomisiones_mantenimiento)),0.0035939681391031,52.3775206523754
+r2_038826_lag1,lag/delta,lag1((ctarjeta_visa_transacciones + mpayroll) * (cproductos * ctrx_quarter)),0.0040196765698846,52.195237925779
+r1_52209_delta1,lag/delta,delta1(Visa_status / cpayroll_trx),0.0035767236114608,52.1879754035715
+r2_086670_delta2,lag/delta,delta2((tcuentas / mcaja_ahorro) / (ctarjeta_visa * ctrx_quarter)),0.0035405836605717,52.1220249141024
+r1_36453_delta1,lag/delta,delta1(mcuenta_corriente / mcaja_ahorro),0.0035651990564077,52.019820616961
+r2_074753_delta2,lag/delta,delta2((ctrx_quarter / ctarjeta_visa) / (Visa_msaldopesos * Visa_mpagospesos)),0.0044568711239733,52.0151397571629
+r2_070811_delta1,lag/delta,delta1((mcaja_ahorro / ctarjeta_visa) / (mcaja_ahorro * Visa_msaldopesos)),0.0039460948654631,51.9487247865838
+r2_001605,ronda 2,(mtarjeta_visa_consumo + mpayroll) + (mcuentas_saldo + mprestamos_personales),0.0042426531746892,51.729572553155
+r2_025066_delta2,lag/delta,delta2((ccomisiones_mantenimiento - ctrx_quarter) - (cproductos - ctrx_quarter)),0.003513279182899,51.7200672704028
+r1_36193_delta2,lag/delta,delta2(ccuenta_corriente / mprestamos_personales),0.0039247027352553,51.6671061426711
+r1_03429,ronda 1,ctarjeta_visa + ctrx_quarter,0.0038050605779816,51.6295100714241
+r2_069944_delta1,lag/delta,delta1((tcuentas / ctrx_quarter) / (mpayroll + mpagomiscuentas)),0.0035928648965611,51.6213822169076
+r2_039506_lag1,lag/delta,lag1((mpayroll + ctrx_quarter) * (cliente_vip - mcaja_ahorro)),0.0035122543864813,51.1866464988278
+r1_38524_delta1,lag/delta,delta1(cprestamos_personales / mprestamos_personales),0.0034921560513272,50.954050105556
+r1_48253_delta1,lag/delta,delta1(ccomisiones_mantenimiento / mcaja_ahorro),0.0034847885523093,50.8465509249373
+r2_071743_delta2,lag/delta,delta2((ctrx_quarter / tcuentas) / (ccaja_seguridad + cpayroll_trx)),0.0048046704908844,50.7427472797511
+r2_074580_delta1,lag/delta,delta1((ctrx_quarter / ctarjeta_visa) / (ccaja_seguridad + mpayroll)),0.003515516290825,50.5100568385241
+r1_02709_delta2,lag/delta,delta2(cdescubierto_preacordado + cprestamos_personales),0.0034271121193189,50.4515753308648
+r1_14286,ronda 1,cdescubierto_preacordado - Visa_status,0.0036931749041597,50.1113732625479
+r2_071002,ronda 2,(mcaja_ahorro / cliente_edad) / (mcaja_ahorro + cdescubierto_preacordado),0.0040851183436708,49.8087911139772
+r2_076348_delta2,lag/delta,delta2((cproductos / mcaja_ahorro) / (ctarjeta_visa_transacciones + mpayroll)),0.0042532666687477,49.6389179865184
+r2_030897_delta1,lag/delta,delta1((cliente_edad / mcaja_ahorro) - (mcomisiones_mantenimiento / ctrx_quarter)),0.0037539776392543,49.419580087497
+r2_049645_delta2,lag/delta,delta2((cliente_edad / mcaja_ahorro) * (mcaja_ahorro / cproductos)),0.004671147656853,49.3325953377634
+r2_067347,ronda 2,(ctarjeta_debito * ctrx_quarter) / (mcaja_ahorro + cdescubierto_preacordado),0.0040396747769727,49.2547094618146
+r2_019994,ronda 2,(ctarjeta_visa_transacciones + mpayroll) - (cliente_vip - mprestamos_personales),0.0037710029280852,49.1452697843698
+r2_093428_delta2,lag/delta,delta2((cliente_antiguedad * cdescubierto_preacordado) / (ctrx_quarter / ctarjeta_visa)),0.0046508223191991,49.1179368145819
+r2_062062,ronda 2,(ctarjeta_master_debitos_automaticos - ctrx_quarter) / (mcaja_ahorro + cdescubierto_preacordado),0.003998615014588,48.7540784015224
+r2_048247_lag1,lag/delta,lag1((cdescubierto_preacordado * ctrx_quarter) * (cproductos + mpayroll)),0.0030476759389568,48.4266212449824
+r2_077124_delta2,lag/delta,delta2((cliente_edad / mcaja_ahorro) / (mpayroll + ctrx_quarter)),0.0032832247050145,48.3333642921825
+r2_074237_delta2,lag/delta,delta2((Visa_Fvencimiento / mcaja_ahorro) / (mpayroll + Visa_msaldopesos)),0.0032792456473324,48.2747873558567
+r2_039794,ronda 2,(mpayroll + ctrx_quarter) * (ctrx_quarter / ctarjeta_visa),0.003954063721063,48.210876005323
+r2_091928_delta2,lag/delta,delta2((Visa_delinquency + Visa_status) / (ctrx_quarter / ccaja_ahorro)),0.0032574342932761,47.9536956804383
+r2_058443,ronda 2,(mpayroll + ctrx_quarter) / (ctarjeta_visa / ctrx_quarter),0.0039281319637662,47.8946967973408
+r1_47383_lag2,lag/delta,lag2(ctarjeta_visa / cproductos),0.0029802961143765,47.8542644204992
+r2_037852_lag1,lag/delta,lag1((mcaja_ahorro + mtarjeta_visa_consumo) * (cproductos + mpayroll)),0.0030114532196453,47.8510535193784
+r2_057717,ronda 2,(ctarjeta_visa_transacciones + mpayroll) / (Visa_mfinanciacion_limite / mcaja_ahorro),0.0036688028017136,47.8133554691822
+r2_073147,ronda 2,(ctrx_quarter / ccaja_ahorro) / (mcaja_ahorro + cdescubierto_preacordado),0.003920431174917,47.8008030711535
+r2_073814_delta2,lag/delta,delta2((ctarjeta_debito / mcaja_ahorro) / (Visa_msaldopesos / ctarjeta_visa)),0.0040953898362002,47.7963730080008
+r2_062446,ronda 2,(ccomisiones_mantenimiento - ctrx_quarter) / (mcaja_ahorro + cdescubierto_preacordado),0.0039152635687531,47.7377957860945
+r2_070663_delta2,lag/delta,delta2((mcaja_ahorro / ctarjeta_visa) / (ccaja_seguridad + cpayroll_trx)),0.0031989254900202,47.0923695282116
+r2_040620_lag2,lag/delta,lag2((ctransferencias_recibidas + ctrx_quarter) * (mcaja_ahorro + mcaja_ahorro_dolares)),0.0032236048833281,47.0356199240259
+r2_048628_lag2,lag/delta,lag2((ctarjeta_debito * ctrx_quarter) * (mcaja_ahorro + matm)),0.003217550837998,46.9472853466016
+r1_06121,ronda 1,ccaja_seguridad + cpayroll_trx,0.0034478196925308,46.7822358913393
+r1_14286_delta2,lag/delta,delta2(cdescubierto_preacordado - Visa_status),0.0035464707350159,46.6878365721688
+r2_070664_delta2,lag/delta,delta2((mcaja_ahorro / ctarjeta_visa) / (ccaja_seguridad + mpayroll)),0.0031508836235319,46.3851303828952
+r2_074907,ronda 2,(mcaja_ahorro + cdescubierto_preacordado) / (cproductos + ctrx_quarter),0.003793498455166,46.2531452576656
+r2_058561,ronda 2,(mpagomiscuentas + ctrx_quarter) / (mcaja_ahorro + cdescubierto_preacordado),0.0037922545362881,46.237978476598
+r2_032488_lag1,lag/delta,lag1((tcuentas / ctrx_quarter) - (ccaja_seguridad + cpayroll_trx)),0.0028875937749109,45.8829655277722
+r2_077927_delta1,lag/delta,delta1((cproductos / mprestamos_personales) / (mforex_sell + ctrx_quarter)),0.0031861387375547,45.7776427176069
+r1_01614,ronda 1,tcuentas + cdescubierto_preacordado,0.0033706490927633,45.7351355426699
+r2_071721,ronda 2,(ctrx_quarter / tcuentas) / (mcaja_ahorro + cdescubierto_preacordado),0.0037412131947155,45.6156446035764
+r2_014474,ronda 2,(mcaja_ahorro / ctarjeta_visa) + (mcuentas_saldo + mprestamos_personales),0.0034954684704935,45.5543907764584
+r2_077547_delta1,lag/delta,delta1((ccaja_ahorro / mcaja_ahorro) / (mpagomiscuentas + ctrx_quarter)),0.0037814695373873,45.4103866021078
+r2_065106,ronda 2,(cliente_edad * mcaja_ahorro) / (mcaja_ahorro + cdescubierto_preacordado),0.0037102881249793,45.2385832288278
+r2_076833_delta2,lag/delta,delta2((ctarjeta_debito / mcaja_ahorro) / (mtarjeta_visa_consumo + mpayroll)),0.0038692515420321,45.1571638748654
+r2_076263_delta2,lag/delta,delta2((cliente_edad * mpayroll) / (ctarjeta_visa_transacciones + mpayroll)),0.0042720756753471,45.1179444595398
+r2_069215_delta2,lag/delta,delta2((cproductos / ctrx_quarter) / (mpayroll + mpagomiscuentas)),0.0038371150581197,44.7821062042456
+r2_072436,ronda 2,(ctrx_quarter / ccuenta_corriente) / (mcaja_ahorro + cdescubierto_preacordado),0.0036680942650495,44.7241244105687
+r2_068843_delta1,lag/delta,delta1((cproductos / mcaja_ahorro) / (ccaja_seguridad + cpayroll_trx)),0.0033853454007755,44.5666874538706
+r2_019083_delta2,lag/delta,delta2((cproductos + ctrx_quarter) - (ctrx_quarter / cdescubierto_preacordado)),0.0030261205303685,44.5484543786984
+r2_000039_lag1,lag/delta,lag1((cproductos + ctrx_quarter) + (mpayroll + mpagomiscuentas)),0.0030540817703906,44.5093625795458
+r2_036963_delta2,lag/delta,delta2((Visa_Fvencimiento / mcaja_ahorro) - (cliente_edad / cdescubierto_preacordado)),0.0042034856060707,44.393555855202
+r2_047909,ronda 2,(mcaja_ahorro * ctrx_quarter) * (mpayroll + Visa_msaldototal),0.0036384726747405,44.3629560232557
+r1_38134,ronda 1,mtarjeta_visa_consumo / Visa_status,0.0032679349525742,44.3414440030246
+r1_50000_delta1,lag/delta,delta1(mprestamos_personales / cprestamos_personales),0.0030377848375101,44.3243195737373
+r2_069356_delta2,lag/delta,delta2((cproductos / ctrx_quarter) / (mcaja_ahorro * Visa_msaldototal)),0.0037946075684735,44.2860108599635
+r2_093578_delta1,lag/delta,delta1((mcomisiones_mantenimiento / mcaja_ahorro) / (ctrx_quarter / ctarjeta_visa)),0.0036778280022487,44.1657905179272
+r2_039049_lag1,lag/delta,lag1((mtarjeta_visa_consumo + mpayroll) * (mcaja_ahorro + mplazo_fijo_dolares)),0.0033927595848608,44.0547617894192
+r1_35038_delta1,lag/delta,delta1(cliente_antiguedad / mcaja_ahorro),0.0030032621264513,43.8205986852042
+r2_084290,ronda 2,(ccaja_ahorro - cpayroll_trx) / (cproductos * ctrx_quarter),0.0035848008448698,43.7085492869423
+r2_049080,ronda 2,(ctarjeta_visa * ctrx_quarter) * (mcaja_ahorro - Visa_mpagospesos),0.0033524172038847,43.6900875063323
+r1_25368,ronda 1,mcaja_ahorro * Visa_msaldopesos,0.003214552603595,43.6171179462443
+r2_011650_lag2,lag/delta,lag2((ctarjeta_visa * ctrx_quarter) + (ccaja_seguridad - ctrx_quarter)),0.0030395940102275,43.6096182317603
+r2_038655_lag1,lag/delta,lag1((ctarjeta_visa_transacciones + mpayroll) * (mcaja_ahorro + mpagomiscuentas)),0.0033576654249779,43.5990664136724
+r2_066029_delta1,lag/delta,delta1((ccuenta_corriente * ctrx_quarter) / (mcaja_ahorro * Visa_msaldopesos)),0.0032936938685554,43.3601325214888
+r1_48317_delta1,lag/delta,delta1(Visa_Fvencimiento / mcaja_ahorro),0.0029705103297059,43.3427172080064
+r2_039627_lag2,lag/delta,lag2((mpayroll + ctrx_quarter) * (mcaja_ahorro * ctarjeta_visa)),0.0026940450327124,43.2579644466383
+r2_077142_delta1,lag/delta,delta1((cproductos / mprestamos_personales) / (mpayroll + ctrx_quarter)),0.0029871160168483,42.9181341551592
+r2_059145,ronda 2,(mforex_sell + ctrx_quarter) / (cdescubierto_preacordado * ctarjeta_visa),0.0032879670849046,42.8501469002611
+r2_073528_delta1,lag/delta,delta1((ctarjeta_debito / mcaja_ahorro) / (mpayroll + mcuenta_debitos_automaticos)),0.003560908615551,42.7617452125954
+r1_36128_delta1,lag/delta,delta1(tcuentas / ctrx_quarter),0.0029278081086152,42.7196490858803
+r2_017632_delta1,lag/delta,delta1((ctarjeta_debito / mcaja_ahorro) + (Visa_status / cdescubierto_preacordado)),0.0032349314250987,42.5865489896697
+r2_065857,ronda 2,(ccuenta_corriente * ctrx_quarter) / (mcaja_ahorro + cdescubierto_preacordado),0.003263668523893,42.5334780036668
+r2_073876_delta2,lag/delta,delta2((Visa_status / mcaja_ahorro) / (ccaja_seguridad + cpayroll_trx)),0.002889185490163,42.5325913850667
+r1_48254_delta1,lag/delta,delta1(mcomisiones_mantenimiento / mcaja_ahorro),0.0029128802854484,42.5018372130914
+r1_34533_delta1,lag/delta,delta1(active_quarter / ctrx_quarter),0.0029128050775783,42.5007398550347
+r2_039444_lag2,lag/delta,lag2((mpayroll + ctrx_quarter) * (mcaja_ahorro + mplazo_fijo_dolares)),0.0029024423690239,42.349537571073
+r2_016530,ronda 2,(ctrx_quarter / ccuenta_corriente) + (mpayroll / cliente_edad),0.0032420595086421,42.2518603797798
+r2_077147_delta1,lag/delta,delta1((ccuenta_corriente / mcaja_ahorro) / (mpayroll + ctrx_quarter)),0.0035183342940663,42.2504846090581
+r1_03094,ronda 1,ctarjeta_debito_transacciones + ctarjeta_visa_transacciones,0.0031010026657614,42.0763993324824
+r2_076365_delta1,lag/delta,delta1((ccaja_ahorro / mcaja_ahorro) / (ctarjeta_visa_transacciones + mpayroll)),0.0029196009172646,41.9480941282276
+r2_060155_delta1,lag/delta,delta1((cprestamos_prendarios - ctrx_quarter) / (mpayroll + mpagomiscuentas)),0.0031804516995221,41.8693456869308
+r2_071721_delta2,lag/delta,delta2((ctrx_quarter / tcuentas) / (mcaja_ahorro + cdescubierto_preacordado)),0.0035834226989239,41.8213197799059
+r1_02703_delta2,lag/delta,delta2(cdescubierto_preacordado + ctarjeta_visa),0.003171234219334,41.7480013305882
+r2_046753_lag1,lag/delta,lag1((cproductos * ctrx_quarter) * (cproductos + mpayroll)),0.002619686803922,41.6260072182845
+r1_03223,ronda 1,mautoservicio + mtarjeta_visa_consumo,0.0030538000302203,41.4359236036144
+r2_089609_delta2,lag/delta,delta2((ctarjeta_visa / ctrx_quarter) / (mcaja_ahorro / ctarjeta_visa)),0.0035366737622091,41.2757234615291
+r1_13000_delta1,lag/delta,delta1(cproductos - ccomisiones_mantenimiento),0.0028262630257409,41.238004747912
+r1_36193_delta1,lag/delta,delta1(ccuenta_corriente / mprestamos_personales),0.0028214214544887,41.1673613801617
+r1_08729,ronda 1,mforex_sell + ctrx_quarter,0.0030329502659161,41.1530205869436
+r1_36622_delta1,lag/delta,delta1(ccaja_ahorro / cpayroll_trx),0.0027986071262639,40.834477509452
+r2_064000_delta2,lag/delta,delta2((ctrx_quarter - Visa_delinquency) / (mpayroll + mpagomiscuentas)),0.0027724768524225,40.8144875052611
+r2_071385_delta2,lag/delta,delta2((mcaja_ahorro / tcuentas) / (ccaja_seguridad + mpayroll)),0.0038622136649709,40.7893386890608
+r2_020456,ronda 2,(mtarjeta_visa_consumo + mpayroll) - (cforex_buy - ctrx_quarter),0.0031214803594106,40.6804230374174
+r2_070301_delta1,lag/delta,delta1((ccaja_ahorro / ctrx_quarter) / (ccaja_seguridad + cpayroll_trx)),0.0033839548697737,40.6367676272974
+r2_077147_lag2,lag/delta,lag2((ccuenta_corriente / mcaja_ahorro) / (mpayroll + ctrx_quarter)),0.0028299786902054,40.6022284122868
+r2_054418_delta2,lag/delta,delta2((ctrx_quarter / ccaja_ahorro) * (cproductos + mpayroll)),0.0027538000920339,40.5395411507581
+r2_039082_lag1,lag/delta,lag1((mtarjeta_visa_consumo + mpayroll) * (ccuenta_debitos_automaticos + ctrx_quarter)),0.0025497216202936,40.5142822462825
+r2_076359_delta2,lag/delta,delta2((ccuenta_corriente / ctrx_quarter) / (ctarjeta_visa_transacciones + mpayroll)),0.0027485662091687,40.4624915455941
+r1_17550,ronda 1,cseguro_accidentes_personales - ctrx_quarter,0.0029788940219252,40.4195506890657
+r2_054097_lag1,lag/delta,lag1((mcaja_ahorro / ccaja_ahorro) * (mpayroll + Visa_msaldototal)),0.0030947118663352,40.1846316157062
+r1_48327_delta1,lag/delta,delta1(Visa_fultimo_cierre / mcaja_ahorro),0.0027539370422723,40.1826962990837
+r2_005655_delta2,lag/delta,delta2((cpayroll2_trx - ctrx_quarter) + (cliente_antiguedad * mcuenta_corriente)),0.0037890629733502,40.016784761525
+r2_048995_lag2,lag/delta,lag2((ctarjeta_visa * ctrx_quarter) * (mcaja_ahorro + mpayroll)),0.0024780127062497,39.7891587719095
+r1_36732,ronda 1,mcaja_ahorro / ctarjeta_visa,0.0029290724604852,39.7435396886024
+r2_069282_delta1,lag/delta,delta1((cproductos / ctrx_quarter) / (mtarjeta_visa_consumo - Visa_mconsumospesos)),0.0027621843335655,39.6863721129657
+r1_03555,ronda 1,ctarjeta_visa_transacciones + ctrx_quarter,0.0029102047748033,39.4875307899342
+r1_52147_delta1,lag/delta,delta1(ccomisiones_mantenimiento / cpayroll_trx),0.002704671901241,39.4638686099228
+r2_020392_lag1,lag/delta,lag1((mtarjeta_visa_consumo + mpayroll) - (cliente_edad - mcaja_ahorro)),0.0024702931188573,39.2521881023655
+r2_001361,ronda 2,(ctarjeta_visa_transacciones + mpayroll) + (cliente_edad * mprestamos_personales),0.0029998501913504,39.0952883829954
+r2_022379_delta2,lag/delta,delta2((ccaja_ahorro - ctrx_quarter) - (cdescubierto_preacordado - ctrx_quarter)),0.0033480491045644,39.0743275368721
+r1_35032_delta2,lag/delta,delta2(cliente_antiguedad / cproductos),0.0026520994191043,39.0423741533363
+r2_076330,ronda 2,(active_quarter / ctrx_quarter) / (ctarjeta_visa_transacciones + mpayroll),0.0029802157704044,38.8394044887492
+r2_048247,ronda 2,(cdescubierto_preacordado * ctrx_quarter) * (cproductos + mpayroll),0.0031833123135429,38.8133034925332
+r2_011621_delta2,lag/delta,delta2((ctarjeta_visa * ctrx_quarter) + (mcuenta_corriente - cprestamos_prendarios)),0.0033169690947878,38.7115997381058
+r2_064154_lag1,lag/delta,lag1((ctrx_quarter - Visa_delinquency) / (ctarjeta_visa * ctrx_quarter)),0.0026555251530941,38.7009061198298
+r1_03354,ronda 1,ctarjeta_visa + cprestamos_personales,0.0028497337306498,38.667020756212
+r2_075171_lag1,lag/delta,lag1((mcuenta_corriente / ctarjeta_visa) / (cproductos + ctrx_quarter)),0.0029690940567714,38.553492556654
+r2_055847_delta2,lag/delta,delta2((ctrx_quarter / ctarjeta_visa) * (mplazo_fijo_dolares + ctrx_quarter)),0.0026175611644778,38.5339258463013
+r2_064024_delta2,lag/delta,delta2((ctrx_quarter - Visa_delinquency) / (ctrx_quarter + Visa_status)),0.0036370556114833,38.4114153272408
+r2_069939_delta2,lag/delta,delta2((tcuentas / ctrx_quarter) / (ccaja_seguridad + mpayroll)),0.0036237827483954,38.2712389012761
+r1_49297_delta1,lag/delta,delta1(ccomisiones_mantenimiento / ctarjeta_visa),0.0026200562014794,38.2292409065785
+r2_076424_delta1,lag/delta,delta1((ctarjeta_visa / ccuenta_corriente) / (ctarjeta_visa_transacciones + mpayroll)),0.0028872787144636,38.0098432586037
+r2_047909_lag2,lag/delta,lag2((mcaja_ahorro * ctrx_quarter) * (mpayroll + Visa_msaldototal)),0.0023624135660023,37.93299696386
+r1_38009,ronda 1,ctarjeta_visa_transacciones / Visa_status,0.0027946987639968,37.9202709195521
+r2_039051,ronda 2,(mtarjeta_visa_consumo + mpayroll) * (mcaja_ahorro + mpagomiscuentas),0.0031061733848294,37.8727684911428
+r2_019083_delta1,lag/delta,delta1((cproductos + ctrx_quarter) - (ctrx_quarter / cdescubierto_preacordado)),0.0026311459132794,37.8036449374576
+r1_35902,ronda 1,cproductos / cdescubierto_preacordado,0.0027755860635638,37.660937503099
+r2_069912_delta2,lag/delta,delta2((tcuentas / ctrx_quarter) / (cproductos + mpayroll)),0.0025579783845445,37.6567893519094
+r2_092115_lag2,lag/delta,lag2((ctarjeta_visa / ctrx_quarter) / (ctrx_quarter / ccaja_ahorro)),0.0025801543295101,37.647032679412
+r2_020150_lag1,lag/delta,lag1((ctarjeta_visa_transacciones + mpayroll) - (active_quarter / mcaja_ahorro)),0.0025751876486376,37.5300890352124
+r2_044418_delta1,lag/delta,delta1((cforex_sell - ctrx_quarter) * (mcaja_ahorro / mcuenta_corriente)),0.0031244788845358,37.5208084248977
+r2_093513_delta2,lag/delta,delta2((ccaja_ahorro / mcaja_ahorro) / (ctrx_quarter / ctarjeta_visa)),0.0025357252620163,37.3291942664588
+r2_072436_delta1,lag/delta,delta1((ctrx_quarter / ccuenta_corriente) / (mcaja_ahorro + cdescubierto_preacordado)),0.0025980490434033,37.3281174074091
+r2_032851_lag2,lag/delta,lag2((ccaja_ahorro / ctrx_quarter) - (ccaja_seguridad + cpayroll_trx)),0.0023208379388199,37.2654220047689
+r2_066976_delta1,lag/delta,delta1((cdescubierto_preacordado * ctrx_quarter) / (mcaja_ahorro + cdescubierto_preacordado)),0.0031007201111927,37.2354973647301
+r2_002191_lag2,lag/delta,lag2((mpayroll + ctrx_quarter) + (ctarjeta_visa_transacciones * ctrx_quarter)),0.0025917229667447,37.1839294201536
+r2_039450,ronda 2,(mpayroll + ctrx_quarter) * (mcuentas_saldo + mprestamos_personales),0.0030395015947097,37.0598566026986
+r2_010802,ronda 2,(cdescubierto_preacordado * ctrx_quarter) + (mcaja_ahorro + ctarjeta_visa),0.0028219663538928,36.777032643381
+r2_011690,ronda 2,(ctarjeta_visa * ctrx_quarter) + (cliente_antiguedad * mprestamos_personales),0.0028119447222016,36.6464265943974
+r2_086081_lag1,lag/delta,lag1((mcuentas_saldo + mpayroll) / (ctarjeta_debito * ctrx_quarter)),0.0025144789634958,36.6453370600364
+r2_042575,ronda 2,(cseguro_auto - ctrx_quarter) * (mcuentas_saldo + mpayroll),0.0028115798800716,36.6416718208666
+r2_053384_lag1,lag/delta,lag1((mcaja_ahorro / ccuenta_corriente) * (mpayroll + Visa_msaldototal)),0.0022976330350573,36.5086731585913
+r2_062854_delta1,lag/delta,delta1((cforex_sell - ctrx_quarter) / (cpayroll_trx + mpagomiscuentas)),0.0030324660554127,36.4158575317272
+r1_05243_lag1,lag/delta,lag1(cinversion1 + Visa_Finiciomora),0.0022843248220217,36.2972097992868
