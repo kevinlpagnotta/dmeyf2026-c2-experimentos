@@ -30,13 +30,14 @@ Friedman (BASE, G, H, F): p = 0,197. La prueba a una cola es a derecha: H1 = gan
 
 ## Contenido
 - `notebooks/C2v3_<MODELO>_P477461.ipynb`: notebook en R de cada modelo, para la primigenia 477461. Las de las otras 9 primigenias son idénticas salvo la semilla.
+- `notebooks/config_nuevo.yaml`: la configuración que leen las cuatro notebooks (`yaml::read_yaml("config_nuevo.yaml", eval.expr = TRUE)`). Es el `config_nuevo.yaml` de la cátedra, sin cambios. Cada notebook pisa solo dos cosas, en la celda "C2v3: parámetros de esta corrida": la semilla primigenia y el nombre del experimento (`C2v3-<MODELO>-P<primigenia>`). Esa celda además verifica que el yaml tenga train y train_final 201901–202104, future 202106, 12 evaluaciones de la BO, `kmaldicion` 1 y 10 semillas finales, y frena si no coincide.
 - `variables/variables_F.csv`, `variables_G.csv`, `variables_H.csv`: las columnas nuevas de cada experimento, con su expresión.
   - Fuerza bruta: `r1_` (ronda 1), `r2_` (ronda 2); los prefijos `lag1`, `lag2`, `delta1` y `delta2` se calculan por fila anterior del mismo cliente.
   - gplearn (`gp_`): sintaxis de gplearn (`add`, `div`, `inv`, ...). Los NA de entrada pasan a 0, y `div`, `log` e `inv` son las funciones protegidas de gplearn.
   - H: `formula` (featuristic) y `formula_R` (tal como se calcula en la notebook).
 
 ## Cómo correr
-Las notebooks esperan el bucket de la cátedra montado en `~/buckets/b1`, con `datasets/competencia_02.csv` y `datasets/config_nuevo.yaml`. F y G leen además sus listas de `exp/HT4960-C2-FG/`. Se ejecutan con kernel `ir`:
+Las notebooks esperan el bucket de la cátedra montado en `~/buckets/b1`, con `datasets/competencia_02.csv` y `datasets/config_nuevo.yaml` (copiar ahí el de `notebooks/`). F y G leen además sus listas de `exp/HT4960-C2-FG/`. Se ejecutan con kernel `ir`:
 
 ```
 jupyter nbconvert --to notebook --execute --ExecutePreprocessor.kernel_name=ir --ExecutePreprocessor.timeout=-1 C2v3_BASE_P477461.ipynb
