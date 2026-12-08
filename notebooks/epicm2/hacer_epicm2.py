@@ -4,6 +4,7 @@
 #   2. Se borra SOLO la cruda `internet` (tmobile_app y cmobile_app_trx se quedan); se siguen borrando los 4 FE del Grupo A
 #      que involucran internet, tmobile_app o cmobile_app_trx.
 #   Igual que EPICM: 78 FE del Grupo A, promedio histórico sin el mes actual, pesos 0,5^(meses desde 201901/6).
+# (07/12 22:13 Kevin: SIN final para Kaggle hasta confirmar que gana en 202106; el código queda desactivado)
 # Agregado (Kevin: "que la que gane alcance para predecir 202108"): después del final de C2v3 (train 201901-202104 -> 202106),
 #   un segundo final para Kaggle: mismos hiperparámetros, train 201901-202106 (con pesos), 128 semillas -> predice 202108.
 #   Escribe prob_202108.csv (probabilidad promedio por cliente) y los cortes 8000..15000 de a 500.
@@ -81,7 +82,7 @@ for p in P:
     y = rep(y, f'exp_name: "C2v3-EPICM-P{p}"', f'exp_name: "C2v3-EPICM2-P{p}"')
     y = rep(y, '  variables_borrar: ["internet", "tmobile_app", "cmobile_app_trx"]   # EPICM: crudas y los FE que las usan\n',
             '  variables_borrar: ["internet"]   # EPICM2: solo la cruda internet (los 4 FE que usan internet/tmobile_app/cmobile_app_trx se borran igual)\n')
-    y = rep(y, '  future: [202106]\n', '  future: [202106]\n  train_kaggle: [' + ','.join(map(str, MESES_K)) + ']   # EPICM2: final para Kaggle\n  future_kaggle: [202108]\n')
+    if False: y = rep(y, '  future: [202106]\n', '  future: [202106]\n  train_kaggle: [' + ','.join(map(str, MESES_K)) + ']   # EPICM2: final para Kaggle\n  future_kaggle: [202108]\n')
     assert y.isascii()
     open(f'config-epicm2-P{p}.yaml', 'w').write(y)
 
@@ -89,16 +90,16 @@ for p in P:
     for c in nb['cells']:
         s = src(c); i = c.get('id')
         if i == '47a723e9':
-            s = rep(s, f'**C2v3 · EPICM · primigenia {p}.**', f'**C2v3 · EPICM2 · primigenia {p}.** EPICM **sin lag/delta 12** y borrando **solo la cruda `internet`** (siguen afuera los 4 FE que usan internet/tmobile_app/cmobile_app_trx); + final para Kaggle (201901–202106 → 202108). Base EPICM:')
+            s = rep(s, f'**C2v3 · EPICM · primigenia {p}.**', f'**C2v3 · EPICM2 · primigenia {p}.** EPICM **sin lag/delta 12** y borrando **solo la cruda `internet`** (siguen afuera los 4 FE que usan internet/tmobile_app/cmobile_app_trx); Solo mide en 202106 (Kevin: primero confirmar que le gana a EPIC/EPICM; sin final para Kaggle). Base EPICM:')
         elif i == '1e636e4c-ae78-4032-9732-a4d0ad476978':
             s = rep(s, f'"config-epicm-P{p}.yaml"', f'"config-epicm2-P{p}.yaml"')
-        elif i == '0dfe45ee':
+        elif i == '0dfe45ee' and False:
             s = rep(s, 'PARAM$future <-  config$produccion$future\n', 'PARAM$future <-  config$produccion$future\nPARAM$train_kaggle <- config$produccion$train_kaggle    # EPICM2\nPARAM$future_kaggle <- config$produccion$future_kaggle  # EPICM2\n')
         elif i == 'e246fd31':
             s = rep(s, '  dataset[, (paste0(campos_lag, "_lag12")) := shift(.SD, n = 12, fill = NA, type = "lag"), by = numero_de_cliente, .SDcols = campos_lag]\n', '  # EPICM2: sin lag 12\n')
             s = rep(s, '    dataset[, paste0(campo, "_delta12") := get(campo) - get(paste0(campo, "_lag12"))]\n', '    # EPICM2: sin delta 12\n')
             assert 'lag12' not in s.replace('sin lag 12', '')
-        elif i == 'e0cb9dbf':
+        elif i == 'e0cb9dbf' and False:
             s = rep(s, 'dfuture <- dataset[foto_mes %in% PARAM$future]   # datos del futuro, para aplicar el modelo\n',
                     'dfuture <- dataset[foto_mes %in% PARAM$future]   # datos del futuro, para aplicar el modelo\n'
                     '# EPICM2: meses que el final de Kaggle suma al train_final (202105-202106) y el mes de Kaggle (202108)\n'
@@ -112,8 +113,8 @@ for p in P:
         elif i == 'c2v3-resumen':
             s = rep(s, 'modelo = "EPICM"', 'modelo = "EPICM2"')
         poner(c, s); nuevas.append(c)
-    nuevas.append(celda('markdown', 'epicm2-kaggle-md', '### EPICM2 · Final para Kaggle (202108)\nMismos hiperparámetros y semillas que el final de C2v3, entrenando con 201901–202106 (con pesos). Escribe `prob_202108.csv` y `kaggle/<experimento>_<corte>.csv` (8.000 a 15.000 de a 500).'))
-    nuevas.append(celda('code', 'epicm2-kaggle-cod', KAGGLE))
+    if False: nuevas.append(celda('markdown', 'epicm2-kaggle-md', '### EPICM2 · Final para Kaggle (202108)\nMismos hiperparámetros y semillas que el final de C2v3, entrenando con 201901–202106 (con pesos). Escribe `prob_202108.csv` y `kaggle/<experimento>_<corte>.csv` (8.000 a 15.000 de a 500).'))
+    if False: nuevas.append(celda('code', 'epicm2-kaggle-cod', KAGGLE))
     nb['cells'] = nuevas
     json.dump(nb, open(f'C2v3_EPICM2_P{p}.ipynb', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('OK', len(P))
